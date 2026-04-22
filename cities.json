@@ -1,0 +1,6297 @@
+[
+  {
+    "title": "Майкоп",
+    "region_code": "01",
+    "kladr_code": "0100000100000"
+  },
+  {
+    "title": "Адыгейск",
+    "region_code": "01",
+    "kladr_code": "0100000200000"
+  },
+  {
+    "title": "Уфа",
+    "region_code": "02",
+    "kladr_code": "0200000100000"
+  },
+  {
+    "title": "Агидель",
+    "region_code": "02",
+    "kladr_code": "0200000200000"
+  },
+  {
+    "title": "Нефтекамск",
+    "region_code": "02",
+    "kladr_code": "0200000300000"
+  },
+  {
+    "title": "Октябрьский",
+    "region_code": "02",
+    "kladr_code": "0200000400000"
+  },
+  {
+    "title": "Салават",
+    "region_code": "02",
+    "kladr_code": "0200000500000"
+  },
+  {
+    "title": "Сибай",
+    "region_code": "02",
+    "kladr_code": "0200000600000"
+  },
+  {
+    "title": "Кумертау",
+    "region_code": "02",
+    "kladr_code": "0200000700000"
+  },
+  {
+    "title": "Межгорье",
+    "region_code": "02",
+    "kladr_code": "0200000800000"
+  },
+  {
+    "title": "Стерлитамак",
+    "region_code": "02",
+    "kladr_code": "0200001400000"
+  },
+  {
+    "title": "Баймак",
+    "region_code": "02",
+    "kladr_code": "0200600100000"
+  },
+  {
+    "title": "Белебей",
+    "region_code": "02",
+    "kladr_code": "0200900100000"
+  },
+  {
+    "title": "Белорецк",
+    "region_code": "02",
+    "kladr_code": "0201100100000"
+  },
+  {
+    "title": "Бирск",
+    "region_code": "02",
+    "kladr_code": "0201300100000"
+  },
+  {
+    "title": "Благовещенск",
+    "region_code": "02",
+    "kladr_code": "0201500100000"
+  },
+  {
+    "title": "Ишимбай",
+    "region_code": "02",
+    "kladr_code": "0202600100000"
+  },
+  {
+    "title": "Мелеуз",
+    "region_code": "02",
+    "kladr_code": "0203500100000"
+  },
+  {
+    "title": "Туймазы",
+    "region_code": "02",
+    "kladr_code": "0204400100000"
+  },
+  {
+    "title": "Учалы",
+    "region_code": "02",
+    "kladr_code": "0204600100000"
+  },
+  {
+    "title": "Янаул",
+    "region_code": "02",
+    "kladr_code": "0205200100000"
+  },
+  {
+    "title": "Давлеканово",
+    "region_code": "02",
+    "kladr_code": "0205900100000"
+  },
+  {
+    "title": "Дюртюли",
+    "region_code": "02",
+    "kladr_code": "0206000100000"
+  },
+  {
+    "title": "Улан-Удэ",
+    "region_code": "03",
+    "kladr_code": "0300000100000"
+  },
+  {
+    "title": "Северобайкальск",
+    "region_code": "03",
+    "kladr_code": "0300000200000"
+  },
+  {
+    "title": "Закаменск",
+    "region_code": "03",
+    "kladr_code": "0300700100000"
+  },
+  {
+    "title": "Бабушкин",
+    "region_code": "03",
+    "kladr_code": "0300900200000"
+  },
+  {
+    "title": "Кяхта",
+    "region_code": "03",
+    "kladr_code": "0301200100000"
+  },
+  {
+    "title": "Гусиноозерск",
+    "region_code": "03",
+    "kladr_code": "0301800100000"
+  },
+  {
+    "title": "Горно-Алтайск",
+    "region_code": "04",
+    "kladr_code": "0400000100000"
+  },
+  {
+    "title": "Махачкала",
+    "region_code": "05",
+    "kladr_code": "0500000100000"
+  },
+  {
+    "title": "Дагестанские Огни",
+    "region_code": "05",
+    "kladr_code": "0500000200000"
+  },
+  {
+    "title": "Избербаш",
+    "region_code": "05",
+    "kladr_code": "0500000300000"
+  },
+  {
+    "title": "Каспийск",
+    "region_code": "05",
+    "kladr_code": "0500000400000"
+  },
+  {
+    "title": "Южно-Сухокумск",
+    "region_code": "05",
+    "kladr_code": "0500000500000"
+  },
+  {
+    "title": "Дербент",
+    "region_code": "05",
+    "kladr_code": "0500000600000"
+  },
+  {
+    "title": "Кизилюрт",
+    "region_code": "05",
+    "kladr_code": "0500000700000"
+  },
+  {
+    "title": "Кизляр",
+    "region_code": "05",
+    "kladr_code": "0500000800000"
+  },
+  {
+    "title": "Хасавюрт",
+    "region_code": "05",
+    "kladr_code": "0500000900000"
+  },
+  {
+    "title": "Буйнакск",
+    "region_code": "05",
+    "kladr_code": "0500001000000"
+  },
+  {
+    "title": "Магас",
+    "region_code": "06",
+    "kladr_code": "0600000100000"
+  },
+  {
+    "title": "Карабулак",
+    "region_code": "06",
+    "kladr_code": "0600000200000"
+  },
+  {
+    "title": "Назрань",
+    "region_code": "06",
+    "kladr_code": "0600000300000"
+  },
+  {
+    "title": "Малгобек",
+    "region_code": "06",
+    "kladr_code": "0600000400000"
+  },
+  {
+    "title": "Сунжа",
+    "region_code": "06",
+    "kladr_code": "0600000500000"
+  },
+  {
+    "title": "Нальчик",
+    "region_code": "07",
+    "kladr_code": "0700000100000"
+  },
+  {
+    "title": "Прохладный",
+    "region_code": "07",
+    "kladr_code": "0700000200000"
+  },
+  {
+    "title": "Баксан",
+    "region_code": "07",
+    "kladr_code": "0700000300000"
+  },
+  {
+    "title": "Майский",
+    "region_code": "07",
+    "kladr_code": "0700400100000"
+  },
+  {
+    "title": "Терек",
+    "region_code": "07",
+    "kladr_code": "0700600100000"
+  },
+  {
+    "title": "Нарткала",
+    "region_code": "07",
+    "kladr_code": "0700700100000"
+  },
+  {
+    "title": "Чегем",
+    "region_code": "07",
+    "kladr_code": "0700800100000"
+  },
+  {
+    "title": "Тырныауз",
+    "region_code": "07",
+    "kladr_code": "0701000100000"
+  },
+  {
+    "title": "Элиста",
+    "region_code": "08",
+    "kladr_code": "0800000100000"
+  },
+  {
+    "title": "Городовиковск",
+    "region_code": "08",
+    "kladr_code": "0800200100000"
+  },
+  {
+    "title": "Лагань",
+    "region_code": "08",
+    "kladr_code": "0800600100000"
+  },
+  {
+    "title": "Черкесск",
+    "region_code": "09",
+    "kladr_code": "0900000100000"
+  },
+  {
+    "title": "Карачаевск",
+    "region_code": "09",
+    "kladr_code": "0900000200000"
+  },
+  {
+    "title": "Теберда",
+    "region_code": "09",
+    "kladr_code": "0900000300000"
+  },
+  {
+    "title": "Усть-Джегута",
+    "region_code": "09",
+    "kladr_code": "0900800100000"
+  },
+  {
+    "title": "Петрозаводск",
+    "region_code": "10",
+    "kladr_code": "1000000100000"
+  },
+  {
+    "title": "Костомукша",
+    "region_code": "10",
+    "kladr_code": "1000000400000"
+  },
+  {
+    "title": "Сортавала",
+    "region_code": "10",
+    "kladr_code": "1000000700000"
+  },
+  {
+    "title": "Беломорск",
+    "region_code": "10",
+    "kladr_code": "1000200100000"
+  },
+  {
+    "title": "Кемь",
+    "region_code": "10",
+    "kladr_code": "1000400100000"
+  },
+  {
+    "title": "Кондопога",
+    "region_code": "10",
+    "kladr_code": "1000500100000"
+  },
+  {
+    "title": "Лахденпохья",
+    "region_code": "10",
+    "kladr_code": "1000600100000"
+  },
+  {
+    "title": "Медвежьегорск",
+    "region_code": "10",
+    "kladr_code": "1000800100000"
+  },
+  {
+    "title": "Олонец",
+    "region_code": "10",
+    "kladr_code": "1001000100000"
+  },
+  {
+    "title": "Питкяранта",
+    "region_code": "10",
+    "kladr_code": "1001100100000"
+  },
+  {
+    "title": "Пудож",
+    "region_code": "10",
+    "kladr_code": "1001300100000"
+  },
+  {
+    "title": "Сегежа",
+    "region_code": "10",
+    "kladr_code": "1001400100000"
+  },
+  {
+    "title": "Суоярви",
+    "region_code": "10",
+    "kladr_code": "1001500100000"
+  },
+  {
+    "title": "Сыктывкар",
+    "region_code": "11",
+    "kladr_code": "1100000100000"
+  },
+  {
+    "title": "Воркута",
+    "region_code": "11",
+    "kladr_code": "1100000200000"
+  },
+  {
+    "title": "Вуктыл",
+    "region_code": "11",
+    "kladr_code": "1100000300000"
+  },
+  {
+    "title": "Инта",
+    "region_code": "11",
+    "kladr_code": "1100000400000"
+  },
+  {
+    "title": "Печора",
+    "region_code": "11",
+    "kladr_code": "1100000500000"
+  },
+  {
+    "title": "Сосногорск",
+    "region_code": "11",
+    "kladr_code": "1100000600000"
+  },
+  {
+    "title": "Усинск",
+    "region_code": "11",
+    "kladr_code": "1100000700000"
+  },
+  {
+    "title": "Ухта",
+    "region_code": "11",
+    "kladr_code": "1100000800000"
+  },
+  {
+    "title": "Емва",
+    "region_code": "11",
+    "kladr_code": "1100600100000"
+  },
+  {
+    "title": "Микунь",
+    "region_code": "11",
+    "kladr_code": "1101700200000"
+  },
+  {
+    "title": "Йошкар-Ола",
+    "region_code": "12",
+    "kladr_code": "1200000100000"
+  },
+  {
+    "title": "Волжск",
+    "region_code": "12",
+    "kladr_code": "1200000200000"
+  },
+  {
+    "title": "Козьмодемьянск",
+    "region_code": "12",
+    "kladr_code": "1200000300000"
+  },
+  {
+    "title": "Звенигово",
+    "region_code": "12",
+    "kladr_code": "1200400100000"
+  },
+  {
+    "title": "Саранск",
+    "region_code": "13",
+    "kladr_code": "1300000100000"
+  },
+  {
+    "title": "Ковылкино",
+    "region_code": "13",
+    "kladr_code": "1300000200000"
+  },
+  {
+    "title": "Рузаевка",
+    "region_code": "13",
+    "kladr_code": "1300000300000"
+  },
+  {
+    "title": "Ардатов",
+    "region_code": "13",
+    "kladr_code": "1300200100000"
+  },
+  {
+    "title": "Инсар",
+    "region_code": "13",
+    "kladr_code": "1301000100000"
+  },
+  {
+    "title": "Краснослободск",
+    "region_code": "13",
+    "kladr_code": "1301500100000"
+  },
+  {
+    "title": "Темников",
+    "region_code": "13",
+    "kladr_code": "1302000100000"
+  },
+  {
+    "title": "Якутск",
+    "region_code": "14",
+    "kladr_code": "1400000100000"
+  },
+  {
+    "title": "Нерюнгри",
+    "region_code": "14",
+    "kladr_code": "1400100100000"
+  },
+  {
+    "title": "Алдан",
+    "region_code": "14",
+    "kladr_code": "1400300100000"
+  },
+  {
+    "title": "Томмот",
+    "region_code": "14",
+    "kladr_code": "1400300200000"
+  },
+  {
+    "title": "Верхоянск",
+    "region_code": "14",
+    "kladr_code": "1401000200000"
+  },
+  {
+    "title": "Вилюйск",
+    "region_code": "14",
+    "kladr_code": "1401100100000"
+  },
+  {
+    "title": "Ленск",
+    "region_code": "14",
+    "kladr_code": "1401500100000"
+  },
+  {
+    "title": "Мирный",
+    "region_code": "14",
+    "kladr_code": "1401700100000"
+  },
+  {
+    "title": "Удачный",
+    "region_code": "14",
+    "kladr_code": "1401700200000"
+  },
+  {
+    "title": "Нюрба",
+    "region_code": "14",
+    "kladr_code": "1402100100000"
+  },
+  {
+    "title": "Олекминск",
+    "region_code": "14",
+    "kladr_code": "1402300100000"
+  },
+  {
+    "title": "Среднеколымск",
+    "region_code": "14",
+    "kladr_code": "1402500100000"
+  },
+  {
+    "title": "Покровск",
+    "region_code": "14",
+    "kladr_code": "1403200100000"
+  },
+  {
+    "title": "Владикавказ",
+    "region_code": "15",
+    "kladr_code": "1500000100000"
+  },
+  {
+    "title": "Алагир",
+    "region_code": "15",
+    "kladr_code": "1500200100000"
+  },
+  {
+    "title": "Ардон",
+    "region_code": "15",
+    "kladr_code": "1500300100000"
+  },
+  {
+    "title": "Дигора",
+    "region_code": "15",
+    "kladr_code": "1500400100000"
+  },
+  {
+    "title": "Моздок",
+    "region_code": "15",
+    "kladr_code": "1500700100000"
+  },
+  {
+    "title": "Беслан",
+    "region_code": "15",
+    "kladr_code": "1500800100000"
+  },
+  {
+    "title": "Казань",
+    "region_code": "16",
+    "kladr_code": "1600000100000"
+  },
+  {
+    "title": "Набережные Челны",
+    "region_code": "16",
+    "kladr_code": "1600000200000"
+  },
+  {
+    "title": "Агрыз",
+    "region_code": "16",
+    "kladr_code": "1600200100000"
+  },
+  {
+    "title": "Азнакаево",
+    "region_code": "16",
+    "kladr_code": "1600300100000"
+  },
+  {
+    "title": "Альметьевск",
+    "region_code": "16",
+    "kladr_code": "1600800100000"
+  },
+  {
+    "title": "Арск",
+    "region_code": "16",
+    "kladr_code": "1601000100000"
+  },
+  {
+    "title": "Бавлы",
+    "region_code": "16",
+    "kladr_code": "1601200100000"
+  },
+  {
+    "title": "Бугульма",
+    "region_code": "16",
+    "kladr_code": "1601400100000"
+  },
+  {
+    "title": "Буинск",
+    "region_code": "16",
+    "kladr_code": "1601500100000"
+  },
+  {
+    "title": "Иннополис",
+    "region_code": "16",
+    "kladr_code": "1601600100000"
+  },
+  {
+    "title": "Елабуга",
+    "region_code": "16",
+    "kladr_code": "1601900100000"
+  },
+  {
+    "title": "Заинск",
+    "region_code": "16",
+    "kladr_code": "1602000100000"
+  },
+  {
+    "title": "Зеленодольск",
+    "region_code": "16",
+    "kladr_code": "1602100100000"
+  },
+  {
+    "title": "Кукмор",
+    "region_code": "16",
+    "kladr_code": "1602400200000"
+  },
+  {
+    "title": "Лаишево",
+    "region_code": "16",
+    "kladr_code": "1602500100000"
+  },
+  {
+    "title": "Лениногорск",
+    "region_code": "16",
+    "kladr_code": "1602600100000"
+  },
+  {
+    "title": "Мамадыш",
+    "region_code": "16",
+    "kladr_code": "1602700100000"
+  },
+  {
+    "title": "Менделеевск",
+    "region_code": "16",
+    "kladr_code": "1602800100000"
+  },
+  {
+    "title": "Мензелинск",
+    "region_code": "16",
+    "kladr_code": "1602900100000"
+  },
+  {
+    "title": "Нижнекамск",
+    "region_code": "16",
+    "kladr_code": "1603100100000"
+  },
+  {
+    "title": "Нурлат",
+    "region_code": "16",
+    "kladr_code": "1603300100000"
+  },
+  {
+    "title": "Болгар",
+    "region_code": "16",
+    "kladr_code": "1603800100000"
+  },
+  {
+    "title": "Тетюши",
+    "region_code": "16",
+    "kladr_code": "1603900100000"
+  },
+  {
+    "title": "Чистополь",
+    "region_code": "16",
+    "kladr_code": "1604300100000"
+  },
+  {
+    "title": "Кызыл",
+    "region_code": "17",
+    "kladr_code": "1700000100000"
+  },
+  {
+    "title": "Ак-Довурак",
+    "region_code": "17",
+    "kladr_code": "1700000200000"
+  },
+  {
+    "title": "Чадан",
+    "region_code": "17",
+    "kladr_code": "1700400100000"
+  },
+  {
+    "title": "Туран",
+    "region_code": "17",
+    "kladr_code": "1700900100000"
+  },
+  {
+    "title": "Шагонар",
+    "region_code": "17",
+    "kladr_code": "1701400100000"
+  },
+  {
+    "title": "Ижевск",
+    "region_code": "18",
+    "kladr_code": "1800000100000"
+  },
+  {
+    "title": "Сарапул",
+    "region_code": "18",
+    "kladr_code": "1800000200000"
+  },
+  {
+    "title": "Воткинск",
+    "region_code": "18",
+    "kladr_code": "1800000300000"
+  },
+  {
+    "title": "Глазов",
+    "region_code": "18",
+    "kladr_code": "1800000400000"
+  },
+  {
+    "title": "Можга",
+    "region_code": "18",
+    "kladr_code": "1800000500000"
+  },
+  {
+    "title": "Камбарка",
+    "region_code": "18",
+    "kladr_code": "1801100100000"
+  },
+  {
+    "title": "Абакан",
+    "region_code": "19",
+    "kladr_code": "1900000100000"
+  },
+  {
+    "title": "Саяногорск",
+    "region_code": "19",
+    "kladr_code": "1900000200000"
+  },
+  {
+    "title": "Черногорск",
+    "region_code": "19",
+    "kladr_code": "1900000300000"
+  },
+  {
+    "title": "Абаза",
+    "region_code": "19",
+    "kladr_code": "1900000400000"
+  },
+  {
+    "title": "Сорск",
+    "region_code": "19",
+    "kladr_code": "1900000500000"
+  },
+  {
+    "title": "Грозный",
+    "region_code": "20",
+    "kladr_code": "2000000100000"
+  },
+  {
+    "title": "Аргун",
+    "region_code": "20",
+    "kladr_code": "2000000200000"
+  },
+  {
+    "title": "Ачхой-Мартан",
+    "region_code": "20",
+    "kladr_code": "2000200100000"
+  },
+  {
+    "title": "Гудермес",
+    "region_code": "20",
+    "kladr_code": "2000500100000"
+  },
+  {
+    "title": "Ойсхара",
+    "region_code": "20",
+    "kladr_code": "2000500200000"
+  },
+  {
+    "title": "Курчалой",
+    "region_code": "20",
+    "kladr_code": "2000600100000"
+  },
+  {
+    "title": "Наурская",
+    "region_code": "20",
+    "kladr_code": "2000800100000"
+  },
+  {
+    "title": "Шелковская",
+    "region_code": "20",
+    "kladr_code": "2001100100000"
+  },
+  {
+    "title": "Шали",
+    "region_code": "20",
+    "kladr_code": "2001200100000"
+  },
+  {
+    "title": "Серноводское",
+    "region_code": "20",
+    "kladr_code": "2002900100000"
+  },
+  {
+    "title": "Чебоксары",
+    "region_code": "21",
+    "kladr_code": "2100000100000"
+  },
+  {
+    "title": "Алатырь",
+    "region_code": "21",
+    "kladr_code": "2100002200000"
+  },
+  {
+    "title": "Канаш",
+    "region_code": "21",
+    "kladr_code": "2100002300000"
+  },
+  {
+    "title": "Новочебоксарск",
+    "region_code": "21",
+    "kladr_code": "2100002400000"
+  },
+  {
+    "title": "Шумерля",
+    "region_code": "21",
+    "kladr_code": "2100002500000"
+  },
+  {
+    "title": "Козловка",
+    "region_code": "21",
+    "kladr_code": "2100800100000"
+  },
+  {
+    "title": "Мариинский Посад",
+    "region_code": "21",
+    "kladr_code": "2101200100000"
+  },
+  {
+    "title": "Цивильск",
+    "region_code": "21",
+    "kladr_code": "2101600100000"
+  },
+  {
+    "title": "Ядрин",
+    "region_code": "21",
+    "kladr_code": "2102000100000"
+  },
+  {
+    "title": "Барнаул",
+    "region_code": "22",
+    "kladr_code": "2200000100000"
+  },
+  {
+    "title": "Алейск",
+    "region_code": "22",
+    "kladr_code": "2200000200000"
+  },
+  {
+    "title": "Белокуриха",
+    "region_code": "22",
+    "kladr_code": "2200000300000"
+  },
+  {
+    "title": "Бийск",
+    "region_code": "22",
+    "kladr_code": "2200000400000"
+  },
+  {
+    "title": "Новоалтайск",
+    "region_code": "22",
+    "kladr_code": "2200000800000"
+  },
+  {
+    "title": "Рубцовск",
+    "region_code": "22",
+    "kladr_code": "2200000900000"
+  },
+  {
+    "title": "Славгород",
+    "region_code": "22",
+    "kladr_code": "2200001000000"
+  },
+  {
+    "title": "Заринск",
+    "region_code": "22",
+    "kladr_code": "2200001100000"
+  },
+  {
+    "title": "Яровое",
+    "region_code": "22",
+    "kladr_code": "2200001200000"
+  },
+  {
+    "title": "Змеиногорск",
+    "region_code": "22",
+    "kladr_code": "2201500100000"
+  },
+  {
+    "title": "Камень-на-Оби",
+    "region_code": "22",
+    "kladr_code": "2201800100000"
+  },
+  {
+    "title": "Горняк",
+    "region_code": "22",
+    "kladr_code": "2202700100000"
+  },
+  {
+    "title": "Краснодар",
+    "region_code": "23",
+    "kladr_code": "2300000100000"
+  },
+  {
+    "title": "Армавир",
+    "region_code": "23",
+    "kladr_code": "2300000200000"
+  },
+  {
+    "title": "Геленджик",
+    "region_code": "23",
+    "kladr_code": "2300000300000"
+  },
+  {
+    "title": "Горячий Ключ",
+    "region_code": "23",
+    "kladr_code": "2300000400000"
+  },
+  {
+    "title": "Новороссийск",
+    "region_code": "23",
+    "kladr_code": "2300000600000"
+  },
+  {
+    "title": "Сочи",
+    "region_code": "23",
+    "kladr_code": "2300000700000"
+  },
+  {
+    "title": "Абинск",
+    "region_code": "23",
+    "kladr_code": "2300200100000"
+  },
+  {
+    "title": "Анапа",
+    "region_code": "23",
+    "kladr_code": "2300300100000"
+  },
+  {
+    "title": "Апшеронск",
+    "region_code": "23",
+    "kladr_code": "2300400100000"
+  },
+  {
+    "title": "Хадыженск",
+    "region_code": "23",
+    "kladr_code": "2300400200000"
+  },
+  {
+    "title": "Белореченск",
+    "region_code": "23",
+    "kladr_code": "2300600100000"
+  },
+  {
+    "title": "Гулькевичи",
+    "region_code": "23",
+    "kladr_code": "2300900100000"
+  },
+  {
+    "title": "Ейск",
+    "region_code": "23",
+    "kladr_code": "2301100100000"
+  },
+  {
+    "title": "Кропоткин",
+    "region_code": "23",
+    "kladr_code": "2301200100000"
+  },
+  {
+    "title": "Кореновск",
+    "region_code": "23",
+    "kladr_code": "2301500100000"
+  },
+  {
+    "title": "Крымск",
+    "region_code": "23",
+    "kladr_code": "2301800100000"
+  },
+  {
+    "title": "Курганинск",
+    "region_code": "23",
+    "kladr_code": "2301900100000"
+  },
+  {
+    "title": "Лабинск",
+    "region_code": "23",
+    "kladr_code": "2302100100000"
+  },
+  {
+    "title": "Новокубанск",
+    "region_code": "23",
+    "kladr_code": "2302400100000"
+  },
+  {
+    "title": "Приморско-Ахтарск",
+    "region_code": "23",
+    "kladr_code": "2302800100000"
+  },
+  {
+    "title": "Славянск-на-Кубани",
+    "region_code": "23",
+    "kladr_code": "2303000100000"
+  },
+  {
+    "title": "Темрюк",
+    "region_code": "23",
+    "kladr_code": "2303300100000"
+  },
+  {
+    "title": "Тимашевск",
+    "region_code": "23",
+    "kladr_code": "2303400100000"
+  },
+  {
+    "title": "Тихорецк",
+    "region_code": "23",
+    "kladr_code": "2303500100000"
+  },
+  {
+    "title": "Туапсе",
+    "region_code": "23",
+    "kladr_code": "2303600100000"
+  },
+  {
+    "title": "Усть-Лабинск",
+    "region_code": "23",
+    "kladr_code": "2303800100000"
+  },
+  {
+    "title": "Красноярск",
+    "region_code": "24",
+    "kladr_code": "2400000100000"
+  },
+  {
+    "title": "Дивногорск",
+    "region_code": "24",
+    "kladr_code": "2400000300000"
+  },
+  {
+    "title": "Железногорск",
+    "region_code": "24",
+    "kladr_code": "2400000400000"
+  },
+  {
+    "title": "Зеленогорск",
+    "region_code": "24",
+    "kladr_code": "2400000500000"
+  },
+  {
+    "title": "Норильск",
+    "region_code": "24",
+    "kladr_code": "2400000900000"
+  },
+  {
+    "title": "Сосновоборск",
+    "region_code": "24",
+    "kladr_code": "2400001000000"
+  },
+  {
+    "title": "Ачинск",
+    "region_code": "24",
+    "kladr_code": "2400301100000"
+  },
+  {
+    "title": "Боготол",
+    "region_code": "24",
+    "kladr_code": "2400701000000"
+  },
+  {
+    "title": "Енисейск",
+    "region_code": "24",
+    "kladr_code": "2401302700000"
+  },
+  {
+    "title": "Лесосибирск",
+    "region_code": "24",
+    "kladr_code": "2401302800000"
+  },
+  {
+    "title": "Иланский",
+    "region_code": "24",
+    "kladr_code": "2401600100000"
+  },
+  {
+    "title": "Канск",
+    "region_code": "24",
+    "kladr_code": "2401901700000"
+  },
+  {
+    "title": "Кодинск",
+    "region_code": "24",
+    "kladr_code": "2402100100000"
+  },
+  {
+    "title": "Артемовск",
+    "region_code": "24",
+    "kladr_code": "2402400200000"
+  },
+  {
+    "title": "Минусинск",
+    "region_code": "24",
+    "kladr_code": "2402601500000"
+  },
+  {
+    "title": "Назарово",
+    "region_code": "24",
+    "kladr_code": "2402801200000"
+  },
+  {
+    "title": "Заозерный",
+    "region_code": "24",
+    "kladr_code": "2403301500000"
+  },
+  {
+    "title": "Бородино",
+    "region_code": "24",
+    "kladr_code": "2403301600000"
+  },
+  {
+    "title": "Игарка",
+    "region_code": "24",
+    "kladr_code": "2403801700000"
+  },
+  {
+    "title": "Ужур",
+    "region_code": "24",
+    "kladr_code": "2404000100000"
+  },
+  {
+    "title": "Уяр",
+    "region_code": "24",
+    "kladr_code": "2404100100000"
+  },
+  {
+    "title": "Шарыпово",
+    "region_code": "24",
+    "kladr_code": "2404200900000"
+  },
+  {
+    "title": "Дудинка",
+    "region_code": "24",
+    "kladr_code": "2404800100000"
+  },
+  {
+    "title": "Владивосток",
+    "region_code": "25",
+    "kladr_code": "2500000100000"
+  },
+  {
+    "title": "Арсеньев",
+    "region_code": "25",
+    "kladr_code": "2500000200000"
+  },
+  {
+    "title": "Артем",
+    "region_code": "25",
+    "kladr_code": "2500000300000"
+  },
+  {
+    "title": "Находка",
+    "region_code": "25",
+    "kladr_code": "2500000400000"
+  },
+  {
+    "title": "Партизанск",
+    "region_code": "25",
+    "kladr_code": "2500000500000"
+  },
+  {
+    "title": "Фокино",
+    "region_code": "25",
+    "kladr_code": "2500000600000"
+  },
+  {
+    "title": "Большой Камень",
+    "region_code": "25",
+    "kladr_code": "2500000700000"
+  },
+  {
+    "title": "Дальнегорск",
+    "region_code": "25",
+    "kladr_code": "2500000800000"
+  },
+  {
+    "title": "Дальнереченск",
+    "region_code": "25",
+    "kladr_code": "2500000900000"
+  },
+  {
+    "title": "Спасск-Дальний",
+    "region_code": "25",
+    "kladr_code": "2500001000000"
+  },
+  {
+    "title": "Уссурийск",
+    "region_code": "25",
+    "kladr_code": "2500001100000"
+  },
+  {
+    "title": "Лесозаводск",
+    "region_code": "25",
+    "kladr_code": "2500001200000"
+  },
+  {
+    "title": "Ставрополь",
+    "region_code": "26",
+    "kladr_code": "2600000100000"
+  },
+  {
+    "title": "Ессентуки",
+    "region_code": "26",
+    "kladr_code": "2600000200000"
+  },
+  {
+    "title": "Железноводск",
+    "region_code": "26",
+    "kladr_code": "2600000300000"
+  },
+  {
+    "title": "Кисловодск",
+    "region_code": "26",
+    "kladr_code": "2600000400000"
+  },
+  {
+    "title": "Лермонтов",
+    "region_code": "26",
+    "kladr_code": "2600000500000"
+  },
+  {
+    "title": "Невинномысск",
+    "region_code": "26",
+    "kladr_code": "2600000600000"
+  },
+  {
+    "title": "Пятигорск",
+    "region_code": "26",
+    "kladr_code": "2600000700000"
+  },
+  {
+    "title": "Георгиевск",
+    "region_code": "26",
+    "kladr_code": "2600000900000"
+  },
+  {
+    "title": "Благодарный",
+    "region_code": "26",
+    "kladr_code": "2600600100000"
+  },
+  {
+    "title": "Буденновск",
+    "region_code": "26",
+    "kladr_code": "2600700100000"
+  },
+  {
+    "title": "Изобильный",
+    "region_code": "26",
+    "kladr_code": "2601000100000"
+  },
+  {
+    "title": "Ипатово",
+    "region_code": "26",
+    "kladr_code": "2601100100000"
+  },
+  {
+    "title": "Новопавловск",
+    "region_code": "26",
+    "kladr_code": "2601200100000"
+  },
+  {
+    "title": "Минеральные Воды",
+    "region_code": "26",
+    "kladr_code": "2601700200000"
+  },
+  {
+    "title": "Нефтекумск",
+    "region_code": "26",
+    "kladr_code": "2601800100000"
+  },
+  {
+    "title": "Новоалександровск",
+    "region_code": "26",
+    "kladr_code": "2601900100000"
+  },
+  {
+    "title": "Светлоград",
+    "region_code": "26",
+    "kladr_code": "2602100100000"
+  },
+  {
+    "title": "Зеленокумск",
+    "region_code": "26",
+    "kladr_code": "2602300100000"
+  },
+  {
+    "title": "Михайловск",
+    "region_code": "26",
+    "kladr_code": "2602700100000"
+  },
+  {
+    "title": "Хабаровск",
+    "region_code": "27",
+    "kladr_code": "2700000100000"
+  },
+  {
+    "title": "Амурск",
+    "region_code": "27",
+    "kladr_code": "2700000300000"
+  },
+  {
+    "title": "Бикин",
+    "region_code": "27",
+    "kladr_code": "2700000400000"
+  },
+  {
+    "title": "Комсомольск-на-Амуре",
+    "region_code": "27",
+    "kladr_code": "2700000500000"
+  },
+  {
+    "title": "Николаевск-на-Амуре",
+    "region_code": "27",
+    "kladr_code": "2700000600000"
+  },
+  {
+    "title": "Советская Гавань",
+    "region_code": "27",
+    "kladr_code": "2700000700000"
+  },
+  {
+    "title": "Вяземский",
+    "region_code": "27",
+    "kladr_code": "2700700100000"
+  },
+  {
+    "title": "Благовещенск",
+    "region_code": "28",
+    "kladr_code": "2800000100000"
+  },
+  {
+    "title": "Райчихинск",
+    "region_code": "28",
+    "kladr_code": "2800000200000"
+  },
+  {
+    "title": "Белогорск",
+    "region_code": "28",
+    "kladr_code": "2800000300000"
+  },
+  {
+    "title": "Зея",
+    "region_code": "28",
+    "kladr_code": "2800000400000"
+  },
+  {
+    "title": "Свободный",
+    "region_code": "28",
+    "kladr_code": "2800000500000"
+  },
+  {
+    "title": "Тында",
+    "region_code": "28",
+    "kladr_code": "2800000600000"
+  },
+  {
+    "title": "Шимановск",
+    "region_code": "28",
+    "kladr_code": "2800000700000"
+  },
+  {
+    "title": "Циолковский",
+    "region_code": "28",
+    "kladr_code": "2800001000000"
+  },
+  {
+    "title": "Завитинск",
+    "region_code": "28",
+    "kladr_code": "2800500100000"
+  },
+  {
+    "title": "Сковородино",
+    "region_code": "28",
+    "kladr_code": "2801700100000"
+  },
+  {
+    "title": "Архангельск",
+    "region_code": "29",
+    "kladr_code": "2900000100000"
+  },
+  {
+    "title": "Мирный",
+    "region_code": "29",
+    "kladr_code": "2900000200000"
+  },
+  {
+    "title": "Новодвинск",
+    "region_code": "29",
+    "kladr_code": "2900000300000"
+  },
+  {
+    "title": "Северодвинск",
+    "region_code": "29",
+    "kladr_code": "2900000400000"
+  },
+  {
+    "title": "Коряжма",
+    "region_code": "29",
+    "kladr_code": "2900000500000"
+  },
+  {
+    "title": "Вельск",
+    "region_code": "29",
+    "kladr_code": "2900200100000"
+  },
+  {
+    "title": "Каргополь",
+    "region_code": "29",
+    "kladr_code": "2900600100000"
+  },
+  {
+    "title": "Котлас",
+    "region_code": "29",
+    "kladr_code": "2900800100000"
+  },
+  {
+    "title": "Сольвычегодск",
+    "region_code": "29",
+    "kladr_code": "2900800300000"
+  },
+  {
+    "title": "Мезень",
+    "region_code": "29",
+    "kladr_code": "2901200100000"
+  },
+  {
+    "title": "Няндома",
+    "region_code": "29",
+    "kladr_code": "2901300100000"
+  },
+  {
+    "title": "Онега",
+    "region_code": "29",
+    "kladr_code": "2901400100000"
+  },
+  {
+    "title": "Шенкурск",
+    "region_code": "29",
+    "kladr_code": "2901900100000"
+  },
+  {
+    "title": "Астрахань",
+    "region_code": "30",
+    "kladr_code": "3000000100000"
+  },
+  {
+    "title": "Знаменск",
+    "region_code": "30",
+    "kladr_code": "3000000200000"
+  },
+  {
+    "title": "Ахтубинск",
+    "region_code": "30",
+    "kladr_code": "3000200100000"
+  },
+  {
+    "title": "Камызяк",
+    "region_code": "30",
+    "kladr_code": "3000600100000"
+  },
+  {
+    "title": "Нариманов",
+    "region_code": "30",
+    "kladr_code": "3000900100000"
+  },
+  {
+    "title": "Харабали",
+    "region_code": "30",
+    "kladr_code": "3001100100000"
+  },
+  {
+    "title": "Белгород",
+    "region_code": "31",
+    "kladr_code": "3100000100000"
+  },
+  {
+    "title": "Старый Оскол",
+    "region_code": "31",
+    "kladr_code": "3100000200000"
+  },
+  {
+    "title": "Шебекино",
+    "region_code": "31",
+    "kladr_code": "3100000300000"
+  },
+  {
+    "title": "Губкин",
+    "region_code": "31",
+    "kladr_code": "3100000400000"
+  },
+  {
+    "title": "Алексеевка",
+    "region_code": "31",
+    "kladr_code": "3100200100000"
+  },
+  {
+    "title": "Валуйки",
+    "region_code": "31",
+    "kladr_code": "3100400100000"
+  },
+  {
+    "title": "Грайворон",
+    "region_code": "31",
+    "kladr_code": "3100700100000"
+  },
+  {
+    "title": "Короча",
+    "region_code": "31",
+    "kladr_code": "3101000100000"
+  },
+  {
+    "title": "Бирюч",
+    "region_code": "31",
+    "kladr_code": "3101200100000"
+  },
+  {
+    "title": "Новый Оскол",
+    "region_code": "31",
+    "kladr_code": "3101400100000"
+  },
+  {
+    "title": "Строитель",
+    "region_code": "31",
+    "kladr_code": "3102100100000"
+  },
+  {
+    "title": "Брянск",
+    "region_code": "32",
+    "kladr_code": "3200000100000"
+  },
+  {
+    "title": "Сельцо",
+    "region_code": "32",
+    "kladr_code": "3200000200000"
+  },
+  {
+    "title": "Клинцы",
+    "region_code": "32",
+    "kladr_code": "3200000300000"
+  },
+  {
+    "title": "Новозыбков",
+    "region_code": "32",
+    "kladr_code": "3200000400000"
+  },
+  {
+    "title": "Фокино",
+    "region_code": "32",
+    "kladr_code": "3200000500000"
+  },
+  {
+    "title": "Стародуб",
+    "region_code": "32",
+    "kladr_code": "3200000600000"
+  },
+  {
+    "title": "Дятьково",
+    "region_code": "32",
+    "kladr_code": "3200600100000"
+  },
+  {
+    "title": "Жуковка",
+    "region_code": "32",
+    "kladr_code": "3200800100000"
+  },
+  {
+    "title": "Злынка",
+    "region_code": "32",
+    "kladr_code": "3200900100000"
+  },
+  {
+    "title": "Карачев",
+    "region_code": "32",
+    "kladr_code": "3201000100000"
+  },
+  {
+    "title": "Мглин",
+    "region_code": "32",
+    "kladr_code": "3201600100000"
+  },
+  {
+    "title": "Почеп",
+    "region_code": "32",
+    "kladr_code": "3202000100000"
+  },
+  {
+    "title": "Севск",
+    "region_code": "32",
+    "kladr_code": "3202200100000"
+  },
+  {
+    "title": "Сураж",
+    "region_code": "32",
+    "kladr_code": "3202500100000"
+  },
+  {
+    "title": "Трубчевск",
+    "region_code": "32",
+    "kladr_code": "3202600100000"
+  },
+  {
+    "title": "Унеча",
+    "region_code": "32",
+    "kladr_code": "3202700100000"
+  },
+  {
+    "title": "Владимир",
+    "region_code": "33",
+    "kladr_code": "3300000100000"
+  },
+  {
+    "title": "Радужный",
+    "region_code": "33",
+    "kladr_code": "3300000200000"
+  },
+  {
+    "title": "Гусь-Хрустальный",
+    "region_code": "33",
+    "kladr_code": "3300000300000"
+  },
+  {
+    "title": "Ковров",
+    "region_code": "33",
+    "kladr_code": "3300000400000"
+  },
+  {
+    "title": "Муром",
+    "region_code": "33",
+    "kladr_code": "3300000500000"
+  },
+  {
+    "title": "Александров",
+    "region_code": "33",
+    "kladr_code": "3300200100000"
+  },
+  {
+    "title": "Карабаново",
+    "region_code": "33",
+    "kladr_code": "3300200200000"
+  },
+  {
+    "title": "Струнино",
+    "region_code": "33",
+    "kladr_code": "3300200300000"
+  },
+  {
+    "title": "Вязники",
+    "region_code": "33",
+    "kladr_code": "3300300100000"
+  },
+  {
+    "title": "Гороховец",
+    "region_code": "33",
+    "kladr_code": "3300400100000"
+  },
+  {
+    "title": "Курлово",
+    "region_code": "33",
+    "kladr_code": "3300500200000"
+  },
+  {
+    "title": "Камешково",
+    "region_code": "33",
+    "kladr_code": "3300600100000"
+  },
+  {
+    "title": "Киржач",
+    "region_code": "33",
+    "kladr_code": "3300700100000"
+  },
+  {
+    "title": "Кольчугино",
+    "region_code": "33",
+    "kladr_code": "3300900100000"
+  },
+  {
+    "title": "Меленки",
+    "region_code": "33",
+    "kladr_code": "3301000100000"
+  },
+  {
+    "title": "Петушки",
+    "region_code": "33",
+    "kladr_code": "3301200100000"
+  },
+  {
+    "title": "Костерево",
+    "region_code": "33",
+    "kladr_code": "3301200200000"
+  },
+  {
+    "title": "Покров",
+    "region_code": "33",
+    "kladr_code": "3301200300000"
+  },
+  {
+    "title": "Собинка",
+    "region_code": "33",
+    "kladr_code": "3301400100000"
+  },
+  {
+    "title": "Лакинск",
+    "region_code": "33",
+    "kladr_code": "3301400200000"
+  },
+  {
+    "title": "Судогда",
+    "region_code": "33",
+    "kladr_code": "3301500100000"
+  },
+  {
+    "title": "Суздаль",
+    "region_code": "33",
+    "kladr_code": "3301600100000"
+  },
+  {
+    "title": "Юрьев-Польский",
+    "region_code": "33",
+    "kladr_code": "3301700100000"
+  },
+  {
+    "title": "Волгоград",
+    "region_code": "34",
+    "kladr_code": "3400000100000"
+  },
+  {
+    "title": "Волжский",
+    "region_code": "34",
+    "kladr_code": "3400000200000"
+  },
+  {
+    "title": "Камышин",
+    "region_code": "34",
+    "kladr_code": "3400000300000"
+  },
+  {
+    "title": "Михайловка",
+    "region_code": "34",
+    "kladr_code": "3400000400000"
+  },
+  {
+    "title": "Урюпинск",
+    "region_code": "34",
+    "kladr_code": "3400000500000"
+  },
+  {
+    "title": "Фролово",
+    "region_code": "34",
+    "kladr_code": "3400000600000"
+  },
+  {
+    "title": "Дубовка",
+    "region_code": "34",
+    "kladr_code": "3400600100000"
+  },
+  {
+    "title": "Жирновск",
+    "region_code": "34",
+    "kladr_code": "3400800100000"
+  },
+  {
+    "title": "Калач-на-Дону",
+    "region_code": "34",
+    "kladr_code": "3401000100000"
+  },
+  {
+    "title": "Петров Вал",
+    "region_code": "34",
+    "kladr_code": "3401100200000"
+  },
+  {
+    "title": "Котельниково",
+    "region_code": "34",
+    "kladr_code": "3401400100000"
+  },
+  {
+    "title": "Котово",
+    "region_code": "34",
+    "kladr_code": "3401500100000"
+  },
+  {
+    "title": "Ленинск",
+    "region_code": "34",
+    "kladr_code": "3401700100000"
+  },
+  {
+    "title": "Николаевск",
+    "region_code": "34",
+    "kladr_code": "3402000100000"
+  },
+  {
+    "title": "Новоаннинский",
+    "region_code": "34",
+    "kladr_code": "3402100100000"
+  },
+  {
+    "title": "Палласовка",
+    "region_code": "34",
+    "kladr_code": "3402400100000"
+  },
+  {
+    "title": "Серафимович",
+    "region_code": "34",
+    "kladr_code": "3402700100000"
+  },
+  {
+    "title": "Краснослободск",
+    "region_code": "34",
+    "kladr_code": "3402800200000"
+  },
+  {
+    "title": "Суровикино",
+    "region_code": "34",
+    "kladr_code": "3403000100000"
+  },
+  {
+    "title": "Вологда",
+    "region_code": "35",
+    "kladr_code": "3500000100000"
+  },
+  {
+    "title": "Череповец",
+    "region_code": "35",
+    "kladr_code": "3500000200000"
+  },
+  {
+    "title": "Бабаево",
+    "region_code": "35",
+    "kladr_code": "3500200100000"
+  },
+  {
+    "title": "Белозерск",
+    "region_code": "35",
+    "kladr_code": "3500400100000"
+  },
+  {
+    "title": "Великий Устюг",
+    "region_code": "35",
+    "kladr_code": "3500600100000"
+  },
+  {
+    "title": "Красавино",
+    "region_code": "35",
+    "kladr_code": "3500600200000"
+  },
+  {
+    "title": "Вытегра",
+    "region_code": "35",
+    "kladr_code": "3500900100000"
+  },
+  {
+    "title": "Грязовец",
+    "region_code": "35",
+    "kladr_code": "3501000100000"
+  },
+  {
+    "title": "Кириллов",
+    "region_code": "35",
+    "kladr_code": "3501200100000"
+  },
+  {
+    "title": "Никольск",
+    "region_code": "35",
+    "kladr_code": "3501500100000"
+  },
+  {
+    "title": "Сокол",
+    "region_code": "35",
+    "kladr_code": "3501700100000"
+  },
+  {
+    "title": "Кадников",
+    "region_code": "35",
+    "kladr_code": "3501700200000"
+  },
+  {
+    "title": "Тотьма",
+    "region_code": "35",
+    "kladr_code": "3502000100000"
+  },
+  {
+    "title": "Устюжна",
+    "region_code": "35",
+    "kladr_code": "3502200100000"
+  },
+  {
+    "title": "Харовск",
+    "region_code": "35",
+    "kladr_code": "3502300100000"
+  },
+  {
+    "title": "Воронеж",
+    "region_code": "36",
+    "kladr_code": "3600000100000"
+  },
+  {
+    "title": "Нововоронеж",
+    "region_code": "36",
+    "kladr_code": "3600000300000"
+  },
+  {
+    "title": "Воронеж-45",
+    "region_code": "36",
+    "kladr_code": "3600000400000"
+  },
+  {
+    "title": "Бобров",
+    "region_code": "36",
+    "kladr_code": "3600300100000"
+  },
+  {
+    "title": "Богучар",
+    "region_code": "36",
+    "kladr_code": "3600400100000"
+  },
+  {
+    "title": "Борисоглебск",
+    "region_code": "36",
+    "kladr_code": "3600500100000"
+  },
+  {
+    "title": "Бутурлиновка",
+    "region_code": "36",
+    "kladr_code": "3600600100000"
+  },
+  {
+    "title": "Калач",
+    "region_code": "36",
+    "kladr_code": "3601100100000"
+  },
+  {
+    "title": "Лиски",
+    "region_code": "36",
+    "kladr_code": "3601500100000"
+  },
+  {
+    "title": "Новохопёрск",
+    "region_code": "36",
+    "kladr_code": "3601800100000"
+  },
+  {
+    "title": "Острогожск",
+    "region_code": "36",
+    "kladr_code": "3602000100000"
+  },
+  {
+    "title": "Павловск",
+    "region_code": "36",
+    "kladr_code": "3602100100000"
+  },
+  {
+    "title": "Поворино",
+    "region_code": "36",
+    "kladr_code": "3602400100000"
+  },
+  {
+    "title": "Россошь",
+    "region_code": "36",
+    "kladr_code": "3602800100000"
+  },
+  {
+    "title": "Семилуки",
+    "region_code": "36",
+    "kladr_code": "3602900100000"
+  },
+  {
+    "title": "Эртиль",
+    "region_code": "36",
+    "kladr_code": "3603300100000"
+  },
+  {
+    "title": "Иваново",
+    "region_code": "37",
+    "kladr_code": "3700000100000"
+  },
+  {
+    "title": "Кинешма",
+    "region_code": "37",
+    "kladr_code": "3700000200000"
+  },
+  {
+    "title": "Кохма",
+    "region_code": "37",
+    "kladr_code": "3700000300000"
+  },
+  {
+    "title": "Вичуга",
+    "region_code": "37",
+    "kladr_code": "3700000400000"
+  },
+  {
+    "title": "Тейково",
+    "region_code": "37",
+    "kladr_code": "3700000500000"
+  },
+  {
+    "title": "Шуя",
+    "region_code": "37",
+    "kladr_code": "3700000600000"
+  },
+  {
+    "title": "Гаврилов Посад",
+    "region_code": "37",
+    "kladr_code": "3700400100000"
+  },
+  {
+    "title": "Заволжск",
+    "region_code": "37",
+    "kladr_code": "3700500100000"
+  },
+  {
+    "title": "Наволоки",
+    "region_code": "37",
+    "kladr_code": "3700700200000"
+  },
+  {
+    "title": "Комсомольск",
+    "region_code": "37",
+    "kladr_code": "3700800100000"
+  },
+  {
+    "title": "Приволжск",
+    "region_code": "37",
+    "kladr_code": "3701300100000"
+  },
+  {
+    "title": "Плес",
+    "region_code": "37",
+    "kladr_code": "3701300200000"
+  },
+  {
+    "title": "Пучеж",
+    "region_code": "37",
+    "kladr_code": "3701400100000"
+  },
+  {
+    "title": "Родники",
+    "region_code": "37",
+    "kladr_code": "3701500100000"
+  },
+  {
+    "title": "Фурманов",
+    "region_code": "37",
+    "kladr_code": "3701800100000"
+  },
+  {
+    "title": "Южа",
+    "region_code": "37",
+    "kladr_code": "3702000100000"
+  },
+  {
+    "title": "Юрьевец",
+    "region_code": "37",
+    "kladr_code": "3702100100000"
+  },
+  {
+    "title": "Саянск",
+    "region_code": "38",
+    "kladr_code": "3800000200000"
+  },
+  {
+    "title": "Иркутск",
+    "region_code": "38",
+    "kladr_code": "3800000300000"
+  },
+  {
+    "title": "Ангарск",
+    "region_code": "38",
+    "kladr_code": "3800000400000"
+  },
+  {
+    "title": "Братск",
+    "region_code": "38",
+    "kladr_code": "3800000500000"
+  },
+  {
+    "title": "Бодайбо",
+    "region_code": "38",
+    "kladr_code": "3800000600000"
+  },
+  {
+    "title": "Зима",
+    "region_code": "38",
+    "kladr_code": "3800000700000"
+  },
+  {
+    "title": "Нижнеудинск",
+    "region_code": "38",
+    "kladr_code": "3800000800000"
+  },
+  {
+    "title": "Тайшет",
+    "region_code": "38",
+    "kladr_code": "3800000900000"
+  },
+  {
+    "title": "Тулун",
+    "region_code": "38",
+    "kladr_code": "3800001000000"
+  },
+  {
+    "title": "Усолье-Сибирское",
+    "region_code": "38",
+    "kladr_code": "3800001100000"
+  },
+  {
+    "title": "Усть-Илимск",
+    "region_code": "38",
+    "kladr_code": "3800001200000"
+  },
+  {
+    "title": "Усть-Кут",
+    "region_code": "38",
+    "kladr_code": "3800001300000"
+  },
+  {
+    "title": "Черемхово",
+    "region_code": "38",
+    "kladr_code": "3800001400000"
+  },
+  {
+    "title": "Шелехов",
+    "region_code": "38",
+    "kladr_code": "3800001500000"
+  },
+  {
+    "title": "Свирск",
+    "region_code": "38",
+    "kladr_code": "3800001600000"
+  },
+  {
+    "title": "Вихоревка",
+    "region_code": "38",
+    "kladr_code": "3800500200000"
+  },
+  {
+    "title": "Киренск",
+    "region_code": "38",
+    "kladr_code": "3801200100000"
+  },
+  {
+    "title": "Железногорск-Илимский",
+    "region_code": "38",
+    "kladr_code": "3801500100000"
+  },
+  {
+    "title": "Алзамай",
+    "region_code": "38",
+    "kladr_code": "3801600200000"
+  },
+  {
+    "title": "Слюдянка",
+    "region_code": "38",
+    "kladr_code": "3801800100000"
+  },
+  {
+    "title": "Байкальск",
+    "region_code": "38",
+    "kladr_code": "3801800200000"
+  },
+  {
+    "title": "Бирюсинск",
+    "region_code": "38",
+    "kladr_code": "3801900200000"
+  },
+  {
+    "title": "Калининград",
+    "region_code": "39",
+    "kladr_code": "3900000100000"
+  },
+  {
+    "title": "Пионерский",
+    "region_code": "39",
+    "kladr_code": "3900000300000"
+  },
+  {
+    "title": "Светлый",
+    "region_code": "39",
+    "kladr_code": "3900000600000"
+  },
+  {
+    "title": "Советск",
+    "region_code": "39",
+    "kladr_code": "3900000700000"
+  },
+  {
+    "title": "Ладушкин",
+    "region_code": "39",
+    "kladr_code": "3900000800000"
+  },
+  {
+    "title": "Мамоново",
+    "region_code": "39",
+    "kladr_code": "3900000900000"
+  },
+  {
+    "title": "Багратионовск",
+    "region_code": "39",
+    "kladr_code": "3900200100000"
+  },
+  {
+    "title": "Гвардейск",
+    "region_code": "39",
+    "kladr_code": "3900300100000"
+  },
+  {
+    "title": "Гурьевск",
+    "region_code": "39",
+    "kladr_code": "3900400100000"
+  },
+  {
+    "title": "Гусев",
+    "region_code": "39",
+    "kladr_code": "3900500100000"
+  },
+  {
+    "title": "Зеленоградск",
+    "region_code": "39",
+    "kladr_code": "3900600100000"
+  },
+  {
+    "title": "Краснознаменск",
+    "region_code": "39",
+    "kladr_code": "3900700100000"
+  },
+  {
+    "title": "Неман",
+    "region_code": "39",
+    "kladr_code": "3900800100000"
+  },
+  {
+    "title": "Нестеров",
+    "region_code": "39",
+    "kladr_code": "3900900100000"
+  },
+  {
+    "title": "Озерск",
+    "region_code": "39",
+    "kladr_code": "3901000100000"
+  },
+  {
+    "title": "Полесск",
+    "region_code": "39",
+    "kladr_code": "3901100100000"
+  },
+  {
+    "title": "Правдинск",
+    "region_code": "39",
+    "kladr_code": "3901200100000"
+  },
+  {
+    "title": "Славск",
+    "region_code": "39",
+    "kladr_code": "3901300100000"
+  },
+  {
+    "title": "Черняховск",
+    "region_code": "39",
+    "kladr_code": "3901400100000"
+  },
+  {
+    "title": "Балтийск",
+    "region_code": "39",
+    "kladr_code": "3901500100000"
+  },
+  {
+    "title": "Приморск",
+    "region_code": "39",
+    "kladr_code": "3901500200000"
+  },
+  {
+    "title": "Светлогорск",
+    "region_code": "39",
+    "kladr_code": "3901600100000"
+  },
+  {
+    "title": "Калуга",
+    "region_code": "40",
+    "kladr_code": "4000000100000"
+  },
+  {
+    "title": "Обнинск",
+    "region_code": "40",
+    "kladr_code": "4000000200000"
+  },
+  {
+    "title": "Боровск",
+    "region_code": "40",
+    "kladr_code": "4000400100000"
+  },
+  {
+    "title": "Балабаново",
+    "region_code": "40",
+    "kladr_code": "4000400200000"
+  },
+  {
+    "title": "Ермолино",
+    "region_code": "40",
+    "kladr_code": "4000400400000"
+  },
+  {
+    "title": "Спас-Деменск",
+    "region_code": "40",
+    "kladr_code": "4000500100000"
+  },
+  {
+    "title": "Кондрово",
+    "region_code": "40",
+    "kladr_code": "4000600100000"
+  },
+  {
+    "title": "Жиздра",
+    "region_code": "40",
+    "kladr_code": "4000800100000"
+  },
+  {
+    "title": "Жуков",
+    "region_code": "40",
+    "kladr_code": "4000900100000"
+  },
+  {
+    "title": "Белоусово",
+    "region_code": "40",
+    "kladr_code": "4000900200000"
+  },
+  {
+    "title": "Кременки",
+    "region_code": "40",
+    "kladr_code": "4000900400000"
+  },
+  {
+    "title": "Киров",
+    "region_code": "40",
+    "kladr_code": "4001100100000"
+  },
+  {
+    "title": "Козельск",
+    "region_code": "40",
+    "kladr_code": "4001200100000"
+  },
+  {
+    "title": "Сосенский",
+    "region_code": "40",
+    "kladr_code": "4001200200000"
+  },
+  {
+    "title": "Людиново",
+    "region_code": "40",
+    "kladr_code": "4001400100000"
+  },
+  {
+    "title": "Малоярославец",
+    "region_code": "40",
+    "kladr_code": "4001500100000"
+  },
+  {
+    "title": "Медынь",
+    "region_code": "40",
+    "kladr_code": "4001600100000"
+  },
+  {
+    "title": "Мещовск",
+    "region_code": "40",
+    "kladr_code": "4001700100000"
+  },
+  {
+    "title": "Мосальск",
+    "region_code": "40",
+    "kladr_code": "4001800100000"
+  },
+  {
+    "title": "Сухиничи",
+    "region_code": "40",
+    "kladr_code": "4002000100000"
+  },
+  {
+    "title": "Таруса",
+    "region_code": "40",
+    "kladr_code": "4002100100000"
+  },
+  {
+    "title": "Юхнов",
+    "region_code": "40",
+    "kladr_code": "4002500100000"
+  },
+  {
+    "title": "Юхнов-1",
+    "region_code": "40",
+    "kladr_code": "4002500200000"
+  },
+  {
+    "title": "Петропавловск-Камчатский",
+    "region_code": "41",
+    "kladr_code": "4100000100000"
+  },
+  {
+    "title": "Вилючинск",
+    "region_code": "41",
+    "kladr_code": "4100000200000"
+  },
+  {
+    "title": "Елизово",
+    "region_code": "41",
+    "kladr_code": "4100500100000"
+  },
+  {
+    "title": "Анжеро-Судженск",
+    "region_code": "42",
+    "kladr_code": "4200000200000"
+  },
+  {
+    "title": "Березовский",
+    "region_code": "42",
+    "kladr_code": "4200000300000"
+  },
+  {
+    "title": "Калтан",
+    "region_code": "42",
+    "kladr_code": "4200000400000"
+  },
+  {
+    "title": "Киселевск",
+    "region_code": "42",
+    "kladr_code": "4200000500000"
+  },
+  {
+    "title": "Мыски",
+    "region_code": "42",
+    "kladr_code": "4200000600000"
+  },
+  {
+    "title": "Осинники",
+    "region_code": "42",
+    "kladr_code": "4200000700000"
+  },
+  {
+    "title": "Тайга",
+    "region_code": "42",
+    "kladr_code": "4200000800000"
+  },
+  {
+    "title": "Кемерово",
+    "region_code": "42",
+    "kladr_code": "4200000900000"
+  },
+  {
+    "title": "Новокузнецк",
+    "region_code": "42",
+    "kladr_code": "4200001200000"
+  },
+  {
+    "title": "Прокопьевск",
+    "region_code": "42",
+    "kladr_code": "4200001300000"
+  },
+  {
+    "title": "Юрга",
+    "region_code": "42",
+    "kladr_code": "4200001400000"
+  },
+  {
+    "title": "Белово",
+    "region_code": "42",
+    "kladr_code": "4200001500000"
+  },
+  {
+    "title": "Бор",
+    "region_code": "52",
+    "kladr_code": "5200000500000"
+  },
+  {
+    "title": "Междуреченск",
+    "region_code": "42",
+    "kladr_code": "4200001600000"
+  },
+  {
+    "title": "Гурьевск",
+    "region_code": "42",
+    "kladr_code": "4200300100000"
+  },
+  {
+    "title": "Салаир",
+    "region_code": "42",
+    "kladr_code": "4200300200000"
+  },
+  {
+    "title": "Ленинск-Кузнецкий",
+    "region_code": "42",
+    "kladr_code": "4200600300000"
+  },
+  {
+    "title": "Полысаево",
+    "region_code": "42",
+    "kladr_code": "4200600400000"
+  },
+  {
+    "title": "Мариинск",
+    "region_code": "42",
+    "kladr_code": "4200700100000"
+  },
+  {
+    "title": "Таштагол",
+    "region_code": "42",
+    "kladr_code": "4201200100000"
+  },
+  {
+    "title": "Топки",
+    "region_code": "42",
+    "kladr_code": "4201400100000"
+  },
+  {
+    "title": "Киров",
+    "region_code": "43",
+    "kladr_code": "4300000100000"
+  },
+  {
+    "title": "Кирово-Чепецк",
+    "region_code": "43",
+    "kladr_code": "4300000400000"
+  },
+  {
+    "title": "Белая Холуница",
+    "region_code": "43",
+    "kladr_code": "4300400100000"
+  },
+  {
+    "title": "Кирс",
+    "region_code": "43",
+    "kladr_code": "4300600100000"
+  },
+  {
+    "title": "Вятские Поляны",
+    "region_code": "43",
+    "kladr_code": "4300800100000"
+  },
+  {
+    "title": "Сосновка",
+    "region_code": "43",
+    "kladr_code": "4300800200000"
+  },
+  {
+    "title": "Зуевка",
+    "region_code": "43",
+    "kladr_code": "4301000100000"
+  },
+  {
+    "title": "Котельнич",
+    "region_code": "43",
+    "kladr_code": "4301400100000"
+  },
+  {
+    "title": "Луза",
+    "region_code": "43",
+    "kladr_code": "4301700100000"
+  },
+  {
+    "title": "Малмыж",
+    "region_code": "43",
+    "kladr_code": "4301800100000"
+  },
+  {
+    "title": "Мураши",
+    "region_code": "43",
+    "kladr_code": "4301900100000"
+  },
+  {
+    "title": "Нолинск",
+    "region_code": "43",
+    "kladr_code": "4302200100000"
+  },
+  {
+    "title": "Омутнинск",
+    "region_code": "43",
+    "kladr_code": "4302300100000"
+  },
+  {
+    "title": "Орлов",
+    "region_code": "43",
+    "kladr_code": "4302600100000"
+  },
+  {
+    "title": "Слободской",
+    "region_code": "43",
+    "kladr_code": "4303100100000"
+  },
+  {
+    "title": "Советск",
+    "region_code": "43",
+    "kladr_code": "4303200100000"
+  },
+  {
+    "title": "Уржум",
+    "region_code": "43",
+    "kladr_code": "4303600100000"
+  },
+  {
+    "title": "Яранск",
+    "region_code": "43",
+    "kladr_code": "4304000100000"
+  },
+  {
+    "title": "Волгореченск",
+    "region_code": "44",
+    "kladr_code": "4400000200000"
+  },
+  {
+    "title": "Кострома",
+    "region_code": "44",
+    "kladr_code": "4400000300000"
+  },
+  {
+    "title": "Буй",
+    "region_code": "44",
+    "kladr_code": "4400300100000"
+  },
+  {
+    "title": "Галич",
+    "region_code": "44",
+    "kladr_code": "4400500100000"
+  },
+  {
+    "title": "Кологрив",
+    "region_code": "44",
+    "kladr_code": "4400700100000"
+  },
+  {
+    "title": "Макарьев",
+    "region_code": "44",
+    "kladr_code": "4400900100000"
+  },
+  {
+    "title": "Мантурово",
+    "region_code": "44",
+    "kladr_code": "4401000100000"
+  },
+  {
+    "title": "Нея",
+    "region_code": "44",
+    "kladr_code": "4401200100000"
+  },
+  {
+    "title": "Нерехта",
+    "region_code": "44",
+    "kladr_code": "4401300100000"
+  },
+  {
+    "title": "Солигалич",
+    "region_code": "44",
+    "kladr_code": "4402000100000"
+  },
+  {
+    "title": "Чухлома",
+    "region_code": "44",
+    "kladr_code": "4402300100000"
+  },
+  {
+    "title": "Шарья",
+    "region_code": "44",
+    "kladr_code": "4402400100000"
+  },
+  {
+    "title": "Курган",
+    "region_code": "45",
+    "kladr_code": "4500000100000"
+  },
+  {
+    "title": "Шадринск",
+    "region_code": "45",
+    "kladr_code": "4500000200000"
+  },
+  {
+    "title": "Далматово",
+    "region_code": "45",
+    "kladr_code": "4500500100000"
+  },
+  {
+    "title": "Катайск",
+    "region_code": "45",
+    "kladr_code": "4500800100000"
+  },
+  {
+    "title": "Куртамыш",
+    "region_code": "45",
+    "kladr_code": "4501000100000"
+  },
+  {
+    "title": "Макушино",
+    "region_code": "45",
+    "kladr_code": "4501200100000"
+  },
+  {
+    "title": "Петухово",
+    "region_code": "45",
+    "kladr_code": "4501500100000"
+  },
+  {
+    "title": "Шумиха",
+    "region_code": "45",
+    "kladr_code": "4502300100000"
+  },
+  {
+    "title": "Щучье",
+    "region_code": "45",
+    "kladr_code": "4502400100000"
+  },
+  {
+    "title": "Курск",
+    "region_code": "46",
+    "kladr_code": "4600000100000"
+  },
+  {
+    "title": "Курчатов",
+    "region_code": "46",
+    "kladr_code": "4600000200000"
+  },
+  {
+    "title": "Железногорск",
+    "region_code": "46",
+    "kladr_code": "4600000300000"
+  },
+  {
+    "title": "Льгов",
+    "region_code": "46",
+    "kladr_code": "4600000400000"
+  },
+  {
+    "title": "Щигры",
+    "region_code": "46",
+    "kladr_code": "4600000500000"
+  },
+  {
+    "title": "Дмитриев",
+    "region_code": "46",
+    "kladr_code": "4600600100000"
+  },
+  {
+    "title": "Обоянь",
+    "region_code": "46",
+    "kladr_code": "4601600100000"
+  },
+  {
+    "title": "Рыльск",
+    "region_code": "46",
+    "kladr_code": "4602000100000"
+  },
+  {
+    "title": "Суджа",
+    "region_code": "46",
+    "kladr_code": "4602300100000"
+  },
+  {
+    "title": "Фатеж",
+    "region_code": "46",
+    "kladr_code": "4602500100000"
+  },
+  {
+    "title": "Сосновый Бор",
+    "region_code": "47",
+    "kladr_code": "4700000400000"
+  },
+  {
+    "title": "Бокситогорск",
+    "region_code": "47",
+    "kladr_code": "4700200100000"
+  },
+  {
+    "title": "Пикалево",
+    "region_code": "47",
+    "kladr_code": "4700200200000"
+  },
+  {
+    "title": "Волосово",
+    "region_code": "47",
+    "kladr_code": "4700300100000"
+  },
+  {
+    "title": "Волхов",
+    "region_code": "47",
+    "kladr_code": "4700400100000"
+  },
+  {
+    "title": "Новая Ладога",
+    "region_code": "47",
+    "kladr_code": "4700400200000"
+  },
+  {
+    "title": "Сясьстрой",
+    "region_code": "47",
+    "kladr_code": "4700400300000"
+  },
+  {
+    "title": "Всеволожск",
+    "region_code": "47",
+    "kladr_code": "4700500100000"
+  },
+  {
+    "title": "Сертолово",
+    "region_code": "47",
+    "kladr_code": "4700500200000"
+  },
+  {
+    "title": "Колтуши",
+    "region_code": "47",
+    "kladr_code": "4700509300000"
+  },
+  {
+    "title": "Бугры",
+    "region_code": "47",
+    "kladr_code": "4700509400000"
+  },
+  {
+    "title": "Кудрово",
+    "region_code": "47",
+    "kladr_code": "4700511600000"
+  },
+  {
+    "title": "Мурино",
+    "region_code": "47",
+    "kladr_code": "4700511700000"
+  },
+  {
+    "title": "Выборг",
+    "region_code": "47",
+    "kladr_code": "4700600100000"
+  },
+  {
+    "title": "Высоцк",
+    "region_code": "47",
+    "kladr_code": "4700600200000"
+  },
+  {
+    "title": "Каменногорск",
+    "region_code": "47",
+    "kladr_code": "4700600300000"
+  },
+  {
+    "title": "Приморск",
+    "region_code": "47",
+    "kladr_code": "4700600400000"
+  },
+  {
+    "title": "Светогорск",
+    "region_code": "47",
+    "kladr_code": "4700600500000"
+  },
+  {
+    "title": "Гатчина",
+    "region_code": "47",
+    "kladr_code": "4700700100000"
+  },
+  {
+    "title": "Коммунар",
+    "region_code": "47",
+    "kladr_code": "4700700200000"
+  },
+  {
+    "title": "Кингисепп",
+    "region_code": "47",
+    "kladr_code": "4700800100000"
+  },
+  {
+    "title": "Ивангород",
+    "region_code": "47",
+    "kladr_code": "4700801100000"
+  },
+  {
+    "title": "Кириши",
+    "region_code": "47",
+    "kladr_code": "4700900100000"
+  },
+  {
+    "title": "Кировск",
+    "region_code": "47",
+    "kladr_code": "4701000100000"
+  },
+  {
+    "title": "Отрадное",
+    "region_code": "47",
+    "kladr_code": "4701000200000"
+  },
+  {
+    "title": "Шлиссельбург",
+    "region_code": "47",
+    "kladr_code": "4701000300000"
+  },
+  {
+    "title": "Лодейное Поле",
+    "region_code": "47",
+    "kladr_code": "4701100100000"
+  },
+  {
+    "title": "Луга",
+    "region_code": "47",
+    "kladr_code": "4701300100000"
+  },
+  {
+    "title": "Подпорожье",
+    "region_code": "47",
+    "kladr_code": "4701400100000"
+  },
+  {
+    "title": "Приозерск",
+    "region_code": "47",
+    "kladr_code": "4701500100000"
+  },
+  {
+    "title": "Сланцы",
+    "region_code": "47",
+    "kladr_code": "4701600100000"
+  },
+  {
+    "title": "Тихвин",
+    "region_code": "47",
+    "kladr_code": "4701700100000"
+  },
+  {
+    "title": "Тосно",
+    "region_code": "47",
+    "kladr_code": "4701800100000"
+  },
+  {
+    "title": "Тельмана",
+    "region_code": "47",
+    "kladr_code": "4701800200000"
+  },
+  {
+    "title": "Никольское",
+    "region_code": "47",
+    "kladr_code": "4701800300000"
+  },
+  {
+    "title": "Любань",
+    "region_code": "47",
+    "kladr_code": "4701800400000"
+  },
+  {
+    "title": "Липецк",
+    "region_code": "48",
+    "kladr_code": "4800000100000"
+  },
+  {
+    "title": "Елец",
+    "region_code": "48",
+    "kladr_code": "4800000200000"
+  },
+  {
+    "title": "Грязи",
+    "region_code": "48",
+    "kladr_code": "4800300100000"
+  },
+  {
+    "title": "Данков",
+    "region_code": "48",
+    "kladr_code": "4800400100000"
+  },
+  {
+    "title": "Задонск",
+    "region_code": "48",
+    "kladr_code": "4800900100000"
+  },
+  {
+    "title": "Лебедянь",
+    "region_code": "48",
+    "kladr_code": "4801200100000"
+  },
+  {
+    "title": "Усмань",
+    "region_code": "48",
+    "kladr_code": "4801600100000"
+  },
+  {
+    "title": "Чаплыгин",
+    "region_code": "48",
+    "kladr_code": "4801800100000"
+  },
+  {
+    "title": "Магадан",
+    "region_code": "49",
+    "kladr_code": "4900000100000"
+  },
+  {
+    "title": "Сусуман",
+    "region_code": "49",
+    "kladr_code": "4900600100000"
+  },
+  {
+    "title": "Домодедово",
+    "region_code": "50",
+    "kladr_code": "5000000100000"
+  },
+  {
+    "title": "Бронницы",
+    "region_code": "50",
+    "kladr_code": "5000000200000"
+  },
+  {
+    "title": "Дубна",
+    "region_code": "50",
+    "kladr_code": "5000000300000"
+  },
+  {
+    "title": "Жуковский",
+    "region_code": "50",
+    "kladr_code": "5000000500000"
+  },
+  {
+    "title": "Королёв",
+    "region_code": "50",
+    "kladr_code": "5000000900000"
+  },
+  {
+    "title": "Краснознаменск",
+    "region_code": "50",
+    "kladr_code": "5000001100000"
+  },
+  {
+    "title": "Лобня",
+    "region_code": "50",
+    "kladr_code": "5000001200000"
+  },
+  {
+    "title": "Лыткарино",
+    "region_code": "50",
+    "kladr_code": "5000001300000"
+  },
+  {
+    "title": "Реутов",
+    "region_code": "50",
+    "kladr_code": "5000001600000"
+  },
+  {
+    "title": "Фрязино",
+    "region_code": "50",
+    "kladr_code": "5000001900000"
+  },
+  {
+    "title": "Электросталь",
+    "region_code": "50",
+    "kladr_code": "5000002100000"
+  },
+  {
+    "title": "Подольск",
+    "region_code": "50",
+    "kladr_code": "5000002400000"
+  },
+  {
+    "title": "Видное",
+    "region_code": "50",
+    "kladr_code": "5000002500000"
+  },
+  {
+    "title": "Долгопрудный",
+    "region_code": "50",
+    "kladr_code": "5000002900000"
+  },
+  {
+    "title": "Химки",
+    "region_code": "50",
+    "kladr_code": "5000003000000"
+  },
+  {
+    "title": "Лосино-Петровский",
+    "region_code": "50",
+    "kladr_code": "5000003100000"
+  },
+  {
+    "title": "Котельники",
+    "region_code": "50",
+    "kladr_code": "5000003200000"
+  },
+  {
+    "title": "Черноголовка",
+    "region_code": "50",
+    "kladr_code": "5000003500000"
+  },
+  {
+    "title": "Балашиха",
+    "region_code": "50",
+    "kladr_code": "5000003600000"
+  },
+  {
+    "title": "Кашира",
+    "region_code": "50",
+    "kladr_code": "5000003800000"
+  },
+  {
+    "title": "Егорьевск",
+    "region_code": "50",
+    "kladr_code": "5000003900000"
+  },
+  {
+    "title": "Мытищи",
+    "region_code": "50",
+    "kladr_code": "5000004400000"
+  },
+  {
+    "title": "Руза",
+    "region_code": "50",
+    "kladr_code": "5000004500000"
+  },
+  {
+    "title": "Зарайск",
+    "region_code": "50",
+    "kladr_code": "5000004600000"
+  },
+  {
+    "title": "Луховицы",
+    "region_code": "50",
+    "kladr_code": "5000004800000"
+  },
+  {
+    "title": "Красногорск",
+    "region_code": "50",
+    "kladr_code": "5000004900000"
+  },
+  {
+    "title": "Чехов",
+    "region_code": "50",
+    "kladr_code": "5000005300000"
+  },
+  {
+    "title": "Ступино",
+    "region_code": "50",
+    "kladr_code": "5000005400000"
+  },
+  {
+    "title": "Можайск",
+    "region_code": "50",
+    "kladr_code": "5000005600000"
+  },
+  {
+    "title": "Талдом",
+    "region_code": "50",
+    "kladr_code": "5000005900000"
+  },
+  {
+    "title": "Щёлково",
+    "region_code": "50",
+    "kladr_code": "5000006200000"
+  },
+  {
+    "title": "Раменское",
+    "region_code": "50",
+    "kladr_code": "5000006300000"
+  },
+  {
+    "title": "Солнечногорск",
+    "region_code": "50",
+    "kladr_code": "5000006500000"
+  },
+  {
+    "title": "Волоколамск",
+    "region_code": "50",
+    "kladr_code": "5000006600000"
+  },
+  {
+    "title": "Орехово-Зуево",
+    "region_code": "50",
+    "kladr_code": "5000100000000"
+  },
+  {
+    "title": "Дрезна",
+    "region_code": "50",
+    "kladr_code": "5000100100000"
+  },
+  {
+    "title": "Куровское",
+    "region_code": "50",
+    "kladr_code": "5000100200000"
+  },
+  {
+    "title": "Ликино-Дулёво",
+    "region_code": "50",
+    "kladr_code": "5000100300000"
+  },
+  {
+    "title": "Чехов-2",
+    "region_code": "50",
+    "kladr_code": "5003700200000"
+  },
+  {
+    "title": "Чехов-3",
+    "region_code": "50",
+    "kladr_code": "5003700300000"
+  },
+  {
+    "title": "Сергиев Посад",
+    "region_code": "50",
+    "kladr_code": "5004100000000"
+  },
+  {
+    "title": "Хотьково",
+    "region_code": "50",
+    "kladr_code": "5004100100000"
+  },
+  {
+    "title": "Пересвет",
+    "region_code": "50",
+    "kladr_code": "5004100200000"
+  },
+  {
+    "title": "Краснозаводск",
+    "region_code": "50",
+    "kladr_code": "5004100300000"
+  },
+  {
+    "title": "Одинцово",
+    "region_code": "50",
+    "kladr_code": "5004200000000"
+  },
+  {
+    "title": "Голицыно",
+    "region_code": "50",
+    "kladr_code": "5004200200000"
+  },
+  {
+    "title": "Кубинка",
+    "region_code": "50",
+    "kladr_code": "5004200300000"
+  },
+  {
+    "title": "Звенигород",
+    "region_code": "50",
+    "kladr_code": "5004200400000"
+  },
+  {
+    "title": "Ногинск",
+    "region_code": "50",
+    "kladr_code": "5004300000000"
+  },
+  {
+    "title": "Электроугли",
+    "region_code": "50",
+    "kladr_code": "5004300200000"
+  },
+  {
+    "title": "Старая Купавна",
+    "region_code": "50",
+    "kladr_code": "5004300300000"
+  },
+  {
+    "title": "Воскресенск",
+    "region_code": "50",
+    "kladr_code": "5004400000000"
+  },
+  {
+    "title": "Белоозёрский",
+    "region_code": "50",
+    "kladr_code": "5004400200000"
+  },
+  {
+    "title": "Дмитров",
+    "region_code": "50",
+    "kladr_code": "5004500000000"
+  },
+  {
+    "title": "Яхрома",
+    "region_code": "50",
+    "kladr_code": "5004500200000"
+  },
+  {
+    "title": "Истра",
+    "region_code": "50",
+    "kladr_code": "5004600000000"
+  },
+  {
+    "title": "Дедовск",
+    "region_code": "50",
+    "kladr_code": "5004600200000"
+  },
+  {
+    "title": "Клин",
+    "region_code": "50",
+    "kladr_code": "5004700000000"
+  },
+  {
+    "title": "Высоковск",
+    "region_code": "50",
+    "kladr_code": "5004700200000"
+  },
+  {
+    "title": "Наро-Фоминск",
+    "region_code": "50",
+    "kladr_code": "5004800000000"
+  },
+  {
+    "title": "Верея",
+    "region_code": "50",
+    "kladr_code": "5004800200000"
+  },
+  {
+    "title": "Апрелевка",
+    "region_code": "50",
+    "kladr_code": "5004800300000"
+  },
+  {
+    "title": "Шатура",
+    "region_code": "50",
+    "kladr_code": "5004900000000"
+  },
+  {
+    "title": "Рошаль",
+    "region_code": "50",
+    "kladr_code": "5004900200000"
+  },
+  {
+    "title": "Пушкино",
+    "region_code": "50",
+    "kladr_code": "5005000000000"
+  },
+  {
+    "title": "Красноармейск",
+    "region_code": "50",
+    "kladr_code": "5005000200000"
+  },
+  {
+    "title": "Ивантеевка",
+    "region_code": "50",
+    "kladr_code": "5005000300000"
+  },
+  {
+    "title": "Коломна",
+    "region_code": "50",
+    "kladr_code": "5005100000000"
+  },
+  {
+    "title": "Озёры",
+    "region_code": "50",
+    "kladr_code": "5005100100000"
+  },
+  {
+    "title": "Павловский Посад",
+    "region_code": "50",
+    "kladr_code": "5005200000000"
+  },
+  {
+    "title": "Электрогорск",
+    "region_code": "50",
+    "kladr_code": "5005200200000"
+  },
+  {
+    "title": "Серпухов",
+    "region_code": "50",
+    "kladr_code": "5005300000000"
+  },
+  {
+    "title": "Протвино",
+    "region_code": "50",
+    "kladr_code": "5005300100000"
+  },
+  {
+    "title": "Пущино",
+    "region_code": "50",
+    "kladr_code": "5005300200000"
+  },
+  {
+    "title": "Люберцы",
+    "region_code": "50",
+    "kladr_code": "5005400000000"
+  },
+  {
+    "title": "Дзержинский",
+    "region_code": "50",
+    "kladr_code": "5005400200000"
+  },
+  {
+    "title": "Мурманск",
+    "region_code": "51",
+    "kladr_code": "5100000100000"
+  },
+  {
+    "title": "Апатиты",
+    "region_code": "51",
+    "kladr_code": "5100000200000"
+  },
+  {
+    "title": "Заозерск",
+    "region_code": "51",
+    "kladr_code": "5100000300000"
+  },
+  {
+    "title": "Кировск",
+    "region_code": "51",
+    "kladr_code": "5100000500000"
+  },
+  {
+    "title": "Мончегорск",
+    "region_code": "51",
+    "kladr_code": "5100000600000"
+  },
+  {
+    "title": "Оленегорск",
+    "region_code": "51",
+    "kladr_code": "5100000700000"
+  },
+  {
+    "title": "Островной",
+    "region_code": "51",
+    "kladr_code": "5100000800000"
+  },
+  {
+    "title": "Полярные Зори",
+    "region_code": "51",
+    "kladr_code": "5100000900000"
+  },
+  {
+    "title": "Полярный",
+    "region_code": "51",
+    "kladr_code": "5100001000000"
+  },
+  {
+    "title": "Североморск",
+    "region_code": "51",
+    "kladr_code": "5100001100000"
+  },
+  {
+    "title": "Гаджиево",
+    "region_code": "51",
+    "kladr_code": "5100001200000"
+  },
+  {
+    "title": "Снежногорск",
+    "region_code": "51",
+    "kladr_code": "5100001300000"
+  },
+  {
+    "title": "Оленегорск-1",
+    "region_code": "51",
+    "kladr_code": "5100001500000"
+  },
+  {
+    "title": "Оленегорск-2",
+    "region_code": "51",
+    "kladr_code": "5100001600000"
+  },
+  {
+    "title": "Кандалакша",
+    "region_code": "51",
+    "kladr_code": "5100100100000"
+  },
+  {
+    "title": "Ковдор",
+    "region_code": "51",
+    "kladr_code": "5100200100000"
+  },
+  {
+    "title": "Кола",
+    "region_code": "51",
+    "kladr_code": "5100300100000"
+  },
+  {
+    "title": "Заполярный",
+    "region_code": "51",
+    "kladr_code": "5100500200000"
+  },
+  {
+    "title": "Дзержинск",
+    "region_code": "52",
+    "kladr_code": "5200000200000"
+  },
+  {
+    "title": "Саров",
+    "region_code": "52",
+    "kladr_code": "5200000300000"
+  },
+  {
+    "title": "Арзамас",
+    "region_code": "52",
+    "kladr_code": "5200000400000"
+  },
+  {
+    "title": "Семенов",
+    "region_code": "52",
+    "kladr_code": "5200000600000"
+  },
+  {
+    "title": "Выкса",
+    "region_code": "52",
+    "kladr_code": "5200000700000"
+  },
+  {
+    "title": "Первомайск",
+    "region_code": "52",
+    "kladr_code": "5200000800000"
+  },
+  {
+    "title": "Шахунья",
+    "region_code": "52",
+    "kladr_code": "5200000900000"
+  },
+  {
+    "title": "Кулебаки",
+    "region_code": "52",
+    "kladr_code": "5200001000000"
+  },
+  {
+    "title": "Навашино",
+    "region_code": "52",
+    "kladr_code": "5200001100000"
+  },
+  {
+    "title": "Перевоз",
+    "region_code": "52",
+    "kladr_code": "5200001200000"
+  },
+  {
+    "title": "Нижний Новгород",
+    "region_code": "52",
+    "kladr_code": "5200100000000"
+  },
+  {
+    "title": "Кстово",
+    "region_code": "52",
+    "kladr_code": "5200100200000"
+  },
+  {
+    "title": "Балахна",
+    "region_code": "52",
+    "kladr_code": "5200400100000"
+  },
+  {
+    "title": "Богородск",
+    "region_code": "52",
+    "kladr_code": "5200500100000"
+  },
+  {
+    "title": "Ветлуга",
+    "region_code": "52",
+    "kladr_code": "5201300100000"
+  },
+  {
+    "title": "Володарск",
+    "region_code": "52",
+    "kladr_code": "5201600100000"
+  },
+  {
+    "title": "Городец",
+    "region_code": "52",
+    "kladr_code": "5202000100000"
+  },
+  {
+    "title": "Заволжье",
+    "region_code": "52",
+    "kladr_code": "5202000200000"
+  },
+  {
+    "title": "Княгинино",
+    "region_code": "52",
+    "kladr_code": "5202300100000"
+  },
+  {
+    "title": "Лукоянов",
+    "region_code": "52",
+    "kladr_code": "5202900100000"
+  },
+  {
+    "title": "Лысково",
+    "region_code": "52",
+    "kladr_code": "5203000100000"
+  },
+  {
+    "title": "Павлово",
+    "region_code": "52",
+    "kladr_code": "5203200100000"
+  },
+  {
+    "title": "Ворсма",
+    "region_code": "52",
+    "kladr_code": "5203200200000"
+  },
+  {
+    "title": "Горбатов",
+    "region_code": "52",
+    "kladr_code": "5203200300000"
+  },
+  {
+    "title": "Сергач",
+    "region_code": "52",
+    "kladr_code": "5203800100000"
+  },
+  {
+    "title": "Урень",
+    "region_code": "52",
+    "kladr_code": "5204500100000"
+  },
+  {
+    "title": "Чкаловск",
+    "region_code": "52",
+    "kladr_code": "5204600100000"
+  },
+  {
+    "title": "Великий Новгород",
+    "region_code": "53",
+    "kladr_code": "5300000100000"
+  },
+  {
+    "title": "Боровичи",
+    "region_code": "53",
+    "kladr_code": "5300300100000"
+  },
+  {
+    "title": "Валдай",
+    "region_code": "53",
+    "kladr_code": "5300400100000"
+  },
+  {
+    "title": "Малая Вишера",
+    "region_code": "53",
+    "kladr_code": "5300900100000"
+  },
+  {
+    "title": "Окуловка",
+    "region_code": "53",
+    "kladr_code": "5301200100000"
+  },
+  {
+    "title": "Пестово",
+    "region_code": "53",
+    "kladr_code": "5301400100000"
+  },
+  {
+    "title": "Сольцы",
+    "region_code": "53",
+    "kladr_code": "5301600100000"
+  },
+  {
+    "title": "Сольцы 2",
+    "region_code": "53",
+    "kladr_code": "5301600200000"
+  },
+  {
+    "title": "Старая Русса",
+    "region_code": "53",
+    "kladr_code": "5301700100000"
+  },
+  {
+    "title": "Холм",
+    "region_code": "53",
+    "kladr_code": "5301900100000"
+  },
+  {
+    "title": "Чудово",
+    "region_code": "53",
+    "kladr_code": "5302000100000"
+  },
+  {
+    "title": "Новосибирск",
+    "region_code": "54",
+    "kladr_code": "5400000100000"
+  },
+  {
+    "title": "Бердск",
+    "region_code": "54",
+    "kladr_code": "5400000200000"
+  },
+  {
+    "title": "Обь",
+    "region_code": "54",
+    "kladr_code": "5400000300000"
+  },
+  {
+    "title": "Искитим",
+    "region_code": "54",
+    "kladr_code": "5400000500000"
+  },
+  {
+    "title": "Барабинск",
+    "region_code": "54",
+    "kladr_code": "5400301200000"
+  },
+  {
+    "title": "Болотное",
+    "region_code": "54",
+    "kladr_code": "5400400100000"
+  },
+  {
+    "title": "Карасук",
+    "region_code": "54",
+    "kladr_code": "5400901300000"
+  },
+  {
+    "title": "Каргат",
+    "region_code": "54",
+    "kladr_code": "5401000100000"
+  },
+  {
+    "title": "Куйбышев",
+    "region_code": "54",
+    "kladr_code": "5401501800000"
+  },
+  {
+    "title": "Купино",
+    "region_code": "54",
+    "kladr_code": "5401600100000"
+  },
+  {
+    "title": "Татарск",
+    "region_code": "54",
+    "kladr_code": "5402302200000"
+  },
+  {
+    "title": "Тогучин",
+    "region_code": "54",
+    "kladr_code": "5402400100000"
+  },
+  {
+    "title": "Черепаново",
+    "region_code": "54",
+    "kladr_code": "5402800100000"
+  },
+  {
+    "title": "Чулым",
+    "region_code": "54",
+    "kladr_code": "5403000100000"
+  },
+  {
+    "title": "Омск",
+    "region_code": "55",
+    "kladr_code": "5500000100000"
+  },
+  {
+    "title": "Исилькуль",
+    "region_code": "55",
+    "kladr_code": "5500700100000"
+  },
+  {
+    "title": "Калачинск",
+    "region_code": "55",
+    "kladr_code": "5500800100000"
+  },
+  {
+    "title": "Называевск",
+    "region_code": "55",
+    "kladr_code": "5501600100000"
+  },
+  {
+    "title": "Тара",
+    "region_code": "55",
+    "kladr_code": "5502800100000"
+  },
+  {
+    "title": "Тюкалинск",
+    "region_code": "55",
+    "kladr_code": "5503000100000"
+  },
+  {
+    "title": "Оренбург",
+    "region_code": "56",
+    "kladr_code": "5600000100000"
+  },
+  {
+    "title": "Медногорск",
+    "region_code": "56",
+    "kladr_code": "5600000200000"
+  },
+  {
+    "title": "Новотроицк",
+    "region_code": "56",
+    "kladr_code": "5600000300000"
+  },
+  {
+    "title": "Орск",
+    "region_code": "56",
+    "kladr_code": "5600000400000"
+  },
+  {
+    "title": "Бугуруслан",
+    "region_code": "56",
+    "kladr_code": "5600000500000"
+  },
+  {
+    "title": "Бузулук",
+    "region_code": "56",
+    "kladr_code": "5600000600000"
+  },
+  {
+    "title": "Гай",
+    "region_code": "56",
+    "kladr_code": "5600000700000"
+  },
+  {
+    "title": "Кувандык",
+    "region_code": "56",
+    "kladr_code": "5600000800000"
+  },
+  {
+    "title": "Сорочинск",
+    "region_code": "56",
+    "kladr_code": "5600000900000"
+  },
+  {
+    "title": "Ясный",
+    "region_code": "56",
+    "kladr_code": "5600001000000"
+  },
+  {
+    "title": "Соль-Илецк",
+    "region_code": "56",
+    "kladr_code": "5601500100000"
+  },
+  {
+    "title": "Абдулино",
+    "region_code": "56",
+    "kladr_code": "5605500100000"
+  },
+  {
+    "title": "Орёл",
+    "region_code": "57",
+    "kladr_code": "5700000100000"
+  },
+  {
+    "title": "Ливны",
+    "region_code": "57",
+    "kladr_code": "5700000200000"
+  },
+  {
+    "title": "Мценск",
+    "region_code": "57",
+    "kladr_code": "5700000300000"
+  },
+  {
+    "title": "Болхов",
+    "region_code": "57",
+    "kladr_code": "5700200100000"
+  },
+  {
+    "title": "Дмитровск",
+    "region_code": "57",
+    "kladr_code": "5700500100000"
+  },
+  {
+    "title": "Малоархангельск",
+    "region_code": "57",
+    "kladr_code": "5701400100000"
+  },
+  {
+    "title": "Новосиль",
+    "region_code": "57",
+    "kladr_code": "5701700100000"
+  },
+  {
+    "title": "Пенза",
+    "region_code": "58",
+    "kladr_code": "5800000100000"
+  },
+  {
+    "title": "Заречный",
+    "region_code": "58",
+    "kladr_code": "5800000200000"
+  },
+  {
+    "title": "Кузнецк",
+    "region_code": "58",
+    "kladr_code": "5800000300000"
+  },
+  {
+    "title": "Спасск",
+    "region_code": "58",
+    "kladr_code": "5800300100000"
+  },
+  {
+    "title": "Белинский",
+    "region_code": "58",
+    "kladr_code": "5800500100000"
+  },
+  {
+    "title": "Городище",
+    "region_code": "58",
+    "kladr_code": "5800800100000"
+  },
+  {
+    "title": "Сурск",
+    "region_code": "58",
+    "kladr_code": "5800800200000"
+  },
+  {
+    "title": "Каменка",
+    "region_code": "58",
+    "kladr_code": "5801100100000"
+  },
+  {
+    "title": "Нижний Ломов",
+    "region_code": "58",
+    "kladr_code": "5802200100000"
+  },
+  {
+    "title": "Никольск",
+    "region_code": "58",
+    "kladr_code": "5802300100000"
+  },
+  {
+    "title": "Сердобск",
+    "region_code": "58",
+    "kladr_code": "5802500100000"
+  },
+  {
+    "title": "Пермь",
+    "region_code": "59",
+    "kladr_code": "5900000100000"
+  },
+  {
+    "title": "Березники",
+    "region_code": "59",
+    "kladr_code": "5900000200000"
+  },
+  {
+    "title": "Александровск",
+    "region_code": "59",
+    "kladr_code": "5900000300000"
+  },
+  {
+    "title": "Гремячинск",
+    "region_code": "59",
+    "kladr_code": "5900000400000"
+  },
+  {
+    "title": "Губаха",
+    "region_code": "59",
+    "kladr_code": "5900000500000"
+  },
+  {
+    "title": "Добрянка",
+    "region_code": "59",
+    "kladr_code": "5900000600000"
+  },
+  {
+    "title": "Кизел",
+    "region_code": "59",
+    "kladr_code": "5900000700000"
+  },
+  {
+    "title": "Кунгур",
+    "region_code": "59",
+    "kladr_code": "5900000900000"
+  },
+  {
+    "title": "Лысьва",
+    "region_code": "59",
+    "kladr_code": "5900001000000"
+  },
+  {
+    "title": "Соликамск",
+    "region_code": "59",
+    "kladr_code": "5900001100000"
+  },
+  {
+    "title": "Чайковский",
+    "region_code": "59",
+    "kladr_code": "5900001200000"
+  },
+  {
+    "title": "Чусовой",
+    "region_code": "59",
+    "kladr_code": "5900001300000"
+  },
+  {
+    "title": "Кудымкар",
+    "region_code": "59",
+    "kladr_code": "5900001400000"
+  },
+  {
+    "title": "Краснокамск",
+    "region_code": "59",
+    "kladr_code": "5900001500000"
+  },
+  {
+    "title": "Верещагино",
+    "region_code": "59",
+    "kladr_code": "5900500100000"
+  },
+  {
+    "title": "Горнозаводск",
+    "region_code": "59",
+    "kladr_code": "5900600100000"
+  },
+  {
+    "title": "Чермоз",
+    "region_code": "59",
+    "kladr_code": "5900800200000"
+  },
+  {
+    "title": "Красновишерск",
+    "region_code": "59",
+    "kladr_code": "5901300100000"
+  },
+  {
+    "title": "Нытва",
+    "region_code": "59",
+    "kladr_code": "5901400100000"
+  },
+  {
+    "title": "Оса",
+    "region_code": "59",
+    "kladr_code": "5901600100000"
+  },
+  {
+    "title": "Оханск",
+    "region_code": "59",
+    "kladr_code": "5901800100000"
+  },
+  {
+    "title": "Очер",
+    "region_code": "59",
+    "kladr_code": "5901900100000"
+  },
+  {
+    "title": "Усолье",
+    "region_code": "59",
+    "kladr_code": "5902400100000"
+  },
+  {
+    "title": "Чердынь",
+    "region_code": "59",
+    "kladr_code": "5902700100000"
+  },
+  {
+    "title": "Чернушка",
+    "region_code": "59",
+    "kladr_code": "5902800100000"
+  },
+  {
+    "title": "Псков",
+    "region_code": "60",
+    "kladr_code": "6000000100000"
+  },
+  {
+    "title": "Великие Луки",
+    "region_code": "60",
+    "kladr_code": "6000000200000"
+  },
+  {
+    "title": "Гдов",
+    "region_code": "60",
+    "kladr_code": "6000400100000"
+  },
+  {
+    "title": "Дно",
+    "region_code": "60",
+    "kladr_code": "6000600100000"
+  },
+  {
+    "title": "Невель",
+    "region_code": "60",
+    "kladr_code": "6001000100000"
+  },
+  {
+    "title": "Новоржев",
+    "region_code": "60",
+    "kladr_code": "6001100100000"
+  },
+  {
+    "title": "Новосокольники",
+    "region_code": "60",
+    "kladr_code": "6001200100000"
+  },
+  {
+    "title": "Опочка",
+    "region_code": "60",
+    "kladr_code": "6001300100000"
+  },
+  {
+    "title": "Остров",
+    "region_code": "60",
+    "kladr_code": "6001400100000"
+  },
+  {
+    "title": "Печоры",
+    "region_code": "60",
+    "kladr_code": "6001600100000"
+  },
+  {
+    "title": "Порхов",
+    "region_code": "60",
+    "kladr_code": "6001800100000"
+  },
+  {
+    "title": "Пустошка",
+    "region_code": "60",
+    "kladr_code": "6001900100000"
+  },
+  {
+    "title": "Пыталово",
+    "region_code": "60",
+    "kladr_code": "6002100100000"
+  },
+  {
+    "title": "Себеж",
+    "region_code": "60",
+    "kladr_code": "6002200100000"
+  },
+  {
+    "title": "Ростов-на-Дону",
+    "region_code": "61",
+    "kladr_code": "6100000100000"
+  },
+  {
+    "title": "Батайск",
+    "region_code": "61",
+    "kladr_code": "6100000300000"
+  },
+  {
+    "title": "Волгодонск",
+    "region_code": "61",
+    "kladr_code": "6100000400000"
+  },
+  {
+    "title": "Гуково",
+    "region_code": "61",
+    "kladr_code": "6100000500000"
+  },
+  {
+    "title": "Донецк",
+    "region_code": "61",
+    "kladr_code": "6100000600000"
+  },
+  {
+    "title": "Зверево",
+    "region_code": "61",
+    "kladr_code": "6100000700000"
+  },
+  {
+    "title": "Каменск-Шахтинский",
+    "region_code": "61",
+    "kladr_code": "6100000800000"
+  },
+  {
+    "title": "Новочеркасск",
+    "region_code": "61",
+    "kladr_code": "6100000900000"
+  },
+  {
+    "title": "Новошахтинск",
+    "region_code": "61",
+    "kladr_code": "6100001000000"
+  },
+  {
+    "title": "Таганрог",
+    "region_code": "61",
+    "kladr_code": "6100001100000"
+  },
+  {
+    "title": "Шахты",
+    "region_code": "61",
+    "kladr_code": "6100001200000"
+  },
+  {
+    "title": "Азов",
+    "region_code": "61",
+    "kladr_code": "6100001300000"
+  },
+  {
+    "title": "Аксай",
+    "region_code": "61",
+    "kladr_code": "6100300100000"
+  },
+  {
+    "title": "Белая Калитва",
+    "region_code": "61",
+    "kladr_code": "6100500100000"
+  },
+  {
+    "title": "Зерноград",
+    "region_code": "61",
+    "kladr_code": "6101300100000"
+  },
+  {
+    "title": "Константиновск",
+    "region_code": "61",
+    "kladr_code": "6101800100000"
+  },
+  {
+    "title": "Красный Сулин",
+    "region_code": "61",
+    "kladr_code": "6101900100000"
+  },
+  {
+    "title": "Миллерово",
+    "region_code": "61",
+    "kladr_code": "6102300100000"
+  },
+  {
+    "title": "Морозовск",
+    "region_code": "61",
+    "kladr_code": "6102500100000"
+  },
+  {
+    "title": "Пролетарск",
+    "region_code": "61",
+    "kladr_code": "6103200100000"
+  },
+  {
+    "title": "Сальск",
+    "region_code": "61",
+    "kladr_code": "6103500100000"
+  },
+  {
+    "title": "Семикаракорск",
+    "region_code": "61",
+    "kladr_code": "6103600100000"
+  },
+  {
+    "title": "Цимлянск",
+    "region_code": "61",
+    "kladr_code": "6104200100000"
+  },
+  {
+    "title": "Рязань",
+    "region_code": "62",
+    "kladr_code": "6200000100000"
+  },
+  {
+    "title": "Сасово",
+    "region_code": "62",
+    "kladr_code": "6200000200000"
+  },
+  {
+    "title": "Скопин",
+    "region_code": "62",
+    "kladr_code": "6200000300000"
+  },
+  {
+    "title": "Касимов",
+    "region_code": "62",
+    "kladr_code": "6200000400000"
+  },
+  {
+    "title": "Спас-Клепики",
+    "region_code": "62",
+    "kladr_code": "6200600100000"
+  },
+  {
+    "title": "Кораблино",
+    "region_code": "62",
+    "kladr_code": "6200700100000"
+  },
+  {
+    "title": "Михайлов",
+    "region_code": "62",
+    "kladr_code": "6200900100000"
+  },
+  {
+    "title": "Новомичуринск",
+    "region_code": "62",
+    "kladr_code": "6201200200000"
+  },
+  {
+    "title": "Рыбное",
+    "region_code": "62",
+    "kladr_code": "6201400100000"
+  },
+  {
+    "title": "Ряжск",
+    "region_code": "62",
+    "kladr_code": "6201500100000"
+  },
+  {
+    "title": "Спасск-Рязанский",
+    "region_code": "62",
+    "kladr_code": "6202000100000"
+  },
+  {
+    "title": "Шацк",
+    "region_code": "62",
+    "kladr_code": "6202400100000"
+  },
+  {
+    "title": "Самара",
+    "region_code": "63",
+    "kladr_code": "6300000100000"
+  },
+  {
+    "title": "Жигулевск",
+    "region_code": "63",
+    "kladr_code": "6300000200000"
+  },
+  {
+    "title": "Новокуйбышевск",
+    "region_code": "63",
+    "kladr_code": "6300000300000"
+  },
+  {
+    "title": "Октябрьск",
+    "region_code": "63",
+    "kladr_code": "6300000400000"
+  },
+  {
+    "title": "Отрадный",
+    "region_code": "63",
+    "kladr_code": "6300000500000"
+  },
+  {
+    "title": "Чапаевск",
+    "region_code": "63",
+    "kladr_code": "6300000600000"
+  },
+  {
+    "title": "Тольятти",
+    "region_code": "63",
+    "kladr_code": "6300000700000"
+  },
+  {
+    "title": "Сызрань",
+    "region_code": "63",
+    "kladr_code": "6300000800000"
+  },
+  {
+    "title": "Похвистнево",
+    "region_code": "63",
+    "kladr_code": "6300000900000"
+  },
+  {
+    "title": "Кинель",
+    "region_code": "63",
+    "kladr_code": "6300001000000"
+  },
+  {
+    "title": "Нефтегорск",
+    "region_code": "63",
+    "kladr_code": "6301700100000"
+  },
+  {
+    "title": "Саратов",
+    "region_code": "64",
+    "kladr_code": "6400000100000"
+  },
+  {
+    "title": "Шиханы",
+    "region_code": "64",
+    "kladr_code": "6400000200000"
+  },
+  {
+    "title": "Аткарск",
+    "region_code": "64",
+    "kladr_code": "6400000300000"
+  },
+  {
+    "title": "Балаково",
+    "region_code": "64",
+    "kladr_code": "6400000400000"
+  },
+  {
+    "title": "Балашов",
+    "region_code": "64",
+    "kladr_code": "6400000500000"
+  },
+  {
+    "title": "Вольск",
+    "region_code": "64",
+    "kladr_code": "6400000600000"
+  },
+  {
+    "title": "Красноармейск",
+    "region_code": "64",
+    "kladr_code": "6400000700000"
+  },
+  {
+    "title": "Маркс",
+    "region_code": "64",
+    "kladr_code": "6400000800000"
+  },
+  {
+    "title": "Пугачев",
+    "region_code": "64",
+    "kladr_code": "6400001000000"
+  },
+  {
+    "title": "Ртищево",
+    "region_code": "64",
+    "kladr_code": "6400001100000"
+  },
+  {
+    "title": "Хвалынск",
+    "region_code": "64",
+    "kladr_code": "6400001200000"
+  },
+  {
+    "title": "Энгельс",
+    "region_code": "64",
+    "kladr_code": "6400001300000"
+  },
+  {
+    "title": "Аркадак",
+    "region_code": "64",
+    "kladr_code": "6400300100000"
+  },
+  {
+    "title": "Ершов",
+    "region_code": "64",
+    "kladr_code": "6401400100000"
+  },
+  {
+    "title": "Калининск",
+    "region_code": "64",
+    "kladr_code": "6401600100000"
+  },
+  {
+    "title": "Красный Кут",
+    "region_code": "64",
+    "kladr_code": "6401800100000"
+  },
+  {
+    "title": "Новоузенск",
+    "region_code": "64",
+    "kladr_code": "6402300100000"
+  },
+  {
+    "title": "Петровск",
+    "region_code": "64",
+    "kladr_code": "6402600700000"
+  },
+  {
+    "title": "Южно-Сахалинск",
+    "region_code": "65",
+    "kladr_code": "6500000100000"
+  },
+  {
+    "title": "Анива",
+    "region_code": "65",
+    "kladr_code": "6500200100000"
+  },
+  {
+    "title": "Долинск",
+    "region_code": "65",
+    "kladr_code": "6500300100000"
+  },
+  {
+    "title": "Корсаков",
+    "region_code": "65",
+    "kladr_code": "6500400100000"
+  },
+  {
+    "title": "Курильск",
+    "region_code": "65",
+    "kladr_code": "6500500100000"
+  },
+  {
+    "title": "Макаров",
+    "region_code": "65",
+    "kladr_code": "6500600100000"
+  },
+  {
+    "title": "Невельск",
+    "region_code": "65",
+    "kladr_code": "6500700100000"
+  },
+  {
+    "title": "Оха",
+    "region_code": "65",
+    "kladr_code": "6500900100000"
+  },
+  {
+    "title": "Поронайск",
+    "region_code": "65",
+    "kladr_code": "6501000100000"
+  },
+  {
+    "title": "Северо-Курильск",
+    "region_code": "65",
+    "kladr_code": "6501100100000"
+  },
+  {
+    "title": "Томари",
+    "region_code": "65",
+    "kladr_code": "6501300100000"
+  },
+  {
+    "title": "Углегорск",
+    "region_code": "65",
+    "kladr_code": "6501500100000"
+  },
+  {
+    "title": "Холмск",
+    "region_code": "65",
+    "kladr_code": "6501600100000"
+  },
+  {
+    "title": "Александровск-Сахалинский",
+    "region_code": "65",
+    "kladr_code": "6501800100000"
+  },
+  {
+    "title": "Екатеринбург",
+    "region_code": "66",
+    "kladr_code": "6600000100000"
+  },
+  {
+    "title": "Асбест",
+    "region_code": "66",
+    "kladr_code": "6600000200000"
+  },
+  {
+    "title": "Березовский",
+    "region_code": "66",
+    "kladr_code": "6600000300000"
+  },
+  {
+    "title": "Верхняя Пышма",
+    "region_code": "66",
+    "kladr_code": "6600000400000"
+  },
+  {
+    "title": "Заречный",
+    "region_code": "66",
+    "kladr_code": "6600000500000"
+  },
+  {
+    "title": "Ивдель",
+    "region_code": "66",
+    "kladr_code": "6600000600000"
+  },
+  {
+    "title": "Карпинск",
+    "region_code": "66",
+    "kladr_code": "6600000700000"
+  },
+  {
+    "title": "Качканар",
+    "region_code": "66",
+    "kladr_code": "6600000800000"
+  },
+  {
+    "title": "Кировград",
+    "region_code": "66",
+    "kladr_code": "6600000900000"
+  },
+  {
+    "title": "Краснотурьинск",
+    "region_code": "66",
+    "kladr_code": "6600001000000"
+  },
+  {
+    "title": "Красноуральск",
+    "region_code": "66",
+    "kladr_code": "6600001100000"
+  },
+  {
+    "title": "Кушва",
+    "region_code": "66",
+    "kladr_code": "6600001200000"
+  },
+  {
+    "title": "Лесной",
+    "region_code": "66",
+    "kladr_code": "6600001300000"
+  },
+  {
+    "title": "Нижняя Тура",
+    "region_code": "66",
+    "kladr_code": "6600001400000"
+  },
+  {
+    "title": "Новоуральск",
+    "region_code": "66",
+    "kladr_code": "6600001500000"
+  },
+  {
+    "title": "Первоуральск",
+    "region_code": "66",
+    "kladr_code": "6600001600000"
+  },
+  {
+    "title": "Полевской",
+    "region_code": "66",
+    "kladr_code": "6600001700000"
+  },
+  {
+    "title": "Ревда",
+    "region_code": "66",
+    "kladr_code": "6600001800000"
+  },
+  {
+    "title": "Североуральск",
+    "region_code": "66",
+    "kladr_code": "6600002100000"
+  },
+  {
+    "title": "Каменск-Уральский",
+    "region_code": "66",
+    "kladr_code": "6600002200000"
+  },
+  {
+    "title": "Нижний Тагил",
+    "region_code": "66",
+    "kladr_code": "6600002300000"
+  },
+  {
+    "title": "Алапаевск",
+    "region_code": "66",
+    "kladr_code": "6600002400000"
+  },
+  {
+    "title": "Нижняя Салда",
+    "region_code": "66",
+    "kladr_code": "6600002700000"
+  },
+  {
+    "title": "Ирбит",
+    "region_code": "66",
+    "kladr_code": "6600002900000"
+  },
+  {
+    "title": "Камышлов",
+    "region_code": "66",
+    "kladr_code": "6600003000000"
+  },
+  {
+    "title": "Красноуфимск",
+    "region_code": "66",
+    "kladr_code": "6600003100000"
+  },
+  {
+    "title": "Серов",
+    "region_code": "66",
+    "kladr_code": "6600003400000"
+  },
+  {
+    "title": "Верхний Тагил",
+    "region_code": "66",
+    "kladr_code": "6600003700000"
+  },
+  {
+    "title": "Среднеуральск",
+    "region_code": "66",
+    "kladr_code": "6600003800000"
+  },
+  {
+    "title": "Волчанск",
+    "region_code": "66",
+    "kladr_code": "6600003900000"
+  },
+  {
+    "title": "Верхняя Тура",
+    "region_code": "66",
+    "kladr_code": "6600004000000"
+  },
+  {
+    "title": "Дегтярск",
+    "region_code": "66",
+    "kladr_code": "6600004100000"
+  },
+  {
+    "title": "Артемовский",
+    "region_code": "66",
+    "kladr_code": "6600300100000"
+  },
+  {
+    "title": "Богданович",
+    "region_code": "66",
+    "kladr_code": "6600800100000"
+  },
+  {
+    "title": "Верхняя Салда",
+    "region_code": "66",
+    "kladr_code": "6600900200000"
+  },
+  {
+    "title": "Верхотурье",
+    "region_code": "66",
+    "kladr_code": "6601000100000"
+  },
+  {
+    "title": "Невьянск",
+    "region_code": "66",
+    "kladr_code": "6601600200000"
+  },
+  {
+    "title": "Нижние Серги",
+    "region_code": "66",
+    "kladr_code": "6601700100000"
+  },
+  {
+    "title": "Михайловск",
+    "region_code": "66",
+    "kladr_code": "6601700200000"
+  },
+  {
+    "title": "Новая Ляля",
+    "region_code": "66",
+    "kladr_code": "6601800100000"
+  },
+  {
+    "title": "Реж",
+    "region_code": "66",
+    "kladr_code": "6602100100000"
+  },
+  {
+    "title": "Сухой Лог",
+    "region_code": "66",
+    "kladr_code": "6602400100000"
+  },
+  {
+    "title": "Сысерть",
+    "region_code": "66",
+    "kladr_code": "6602500100000"
+  },
+  {
+    "title": "Арамиль",
+    "region_code": "66",
+    "kladr_code": "6602500200000"
+  },
+  {
+    "title": "Тавда",
+    "region_code": "66",
+    "kladr_code": "6602700200000"
+  },
+  {
+    "title": "Талица",
+    "region_code": "66",
+    "kladr_code": "6602800100000"
+  },
+  {
+    "title": "Туринск",
+    "region_code": "66",
+    "kladr_code": "6603000100000"
+  },
+  {
+    "title": "Десногорск",
+    "region_code": "67",
+    "kladr_code": "6700000200000"
+  },
+  {
+    "title": "Смоленск",
+    "region_code": "67",
+    "kladr_code": "6700000300000"
+  },
+  {
+    "title": "Велиж",
+    "region_code": "67",
+    "kladr_code": "6700200100000"
+  },
+  {
+    "title": "Вязьма",
+    "region_code": "67",
+    "kladr_code": "6700300100000"
+  },
+  {
+    "title": "Гагарин",
+    "region_code": "67",
+    "kladr_code": "6700400100000"
+  },
+  {
+    "title": "Демидов",
+    "region_code": "67",
+    "kladr_code": "6700600100000"
+  },
+  {
+    "title": "Дорогобуж",
+    "region_code": "67",
+    "kladr_code": "6700700100000"
+  },
+  {
+    "title": "Духовщина",
+    "region_code": "67",
+    "kladr_code": "6700800100000"
+  },
+  {
+    "title": "Ельня",
+    "region_code": "67",
+    "kladr_code": "6700900100000"
+  },
+  {
+    "title": "Починок",
+    "region_code": "67",
+    "kladr_code": "6701500100000"
+  },
+  {
+    "title": "Рославль",
+    "region_code": "67",
+    "kladr_code": "6701600100000"
+  },
+  {
+    "title": "Рудня",
+    "region_code": "67",
+    "kladr_code": "6701700100000"
+  },
+  {
+    "title": "Сафоново",
+    "region_code": "67",
+    "kladr_code": "6701800100000"
+  },
+  {
+    "title": "Сычевка",
+    "region_code": "67",
+    "kladr_code": "6701900100000"
+  },
+  {
+    "title": "Ярцево",
+    "region_code": "67",
+    "kladr_code": "6702500100000"
+  },
+  {
+    "title": "Котовск",
+    "region_code": "68",
+    "kladr_code": "6800000200000"
+  },
+  {
+    "title": "Моршанск",
+    "region_code": "68",
+    "kladr_code": "6800000300000"
+  },
+  {
+    "title": "Тамбов",
+    "region_code": "68",
+    "kladr_code": "6800000400000"
+  },
+  {
+    "title": "Кирсанов",
+    "region_code": "68",
+    "kladr_code": "6800000500000"
+  },
+  {
+    "title": "Мичуринск",
+    "region_code": "68",
+    "kladr_code": "6800000600000"
+  },
+  {
+    "title": "Рассказово",
+    "region_code": "68",
+    "kladr_code": "6800000700000"
+  },
+  {
+    "title": "Уварово",
+    "region_code": "68",
+    "kladr_code": "6800000800000"
+  },
+  {
+    "title": "Жердевка",
+    "region_code": "68",
+    "kladr_code": "6800400200000"
+  },
+  {
+    "title": "Тверь",
+    "region_code": "69",
+    "kladr_code": "6900000100000"
+  },
+  {
+    "title": "Торжок",
+    "region_code": "69",
+    "kladr_code": "6900000200000"
+  },
+  {
+    "title": "Ржев",
+    "region_code": "69",
+    "kladr_code": "6900000300000"
+  },
+  {
+    "title": "Нелидово",
+    "region_code": "69",
+    "kladr_code": "6900000400000"
+  },
+  {
+    "title": "Кимры",
+    "region_code": "69",
+    "kladr_code": "6900000500000"
+  },
+  {
+    "title": "Вышний Волочек",
+    "region_code": "69",
+    "kladr_code": "6900000600000"
+  },
+  {
+    "title": "Удомля",
+    "region_code": "69",
+    "kladr_code": "6900000700000"
+  },
+  {
+    "title": "Осташков",
+    "region_code": "69",
+    "kladr_code": "6900000800000"
+  },
+  {
+    "title": "Кашин",
+    "region_code": "69",
+    "kladr_code": "6900000900000"
+  },
+  {
+    "title": "Андреаполь",
+    "region_code": "69",
+    "kladr_code": "6900001000000"
+  },
+  {
+    "title": "Весьегонск",
+    "region_code": "69",
+    "kladr_code": "6900001100000"
+  },
+  {
+    "title": "Красный Холм",
+    "region_code": "69",
+    "kladr_code": "6900001200000"
+  },
+  {
+    "title": "Западная Двина",
+    "region_code": "69",
+    "kladr_code": "6900001300000"
+  },
+  {
+    "title": "Лихославль",
+    "region_code": "69",
+    "kladr_code": "6900002300000"
+  },
+  {
+    "title": "Белый",
+    "region_code": "69",
+    "kladr_code": "6900002400000"
+  },
+  {
+    "title": "Зубцов",
+    "region_code": "69",
+    "kladr_code": "6900002500000"
+  },
+  {
+    "title": "Старица",
+    "region_code": "69",
+    "kladr_code": "6900003000000"
+  },
+  {
+    "title": "Бежецк",
+    "region_code": "69",
+    "kladr_code": "6900300200000"
+  },
+  {
+    "title": "Бологое",
+    "region_code": "69",
+    "kladr_code": "6900500100000"
+  },
+  {
+    "title": "Калязин",
+    "region_code": "69",
+    "kladr_code": "6901100200000"
+  },
+  {
+    "title": "Конаково",
+    "region_code": "69",
+    "kladr_code": "6901500100000"
+  },
+  {
+    "title": "Кувшиново",
+    "region_code": "69",
+    "kladr_code": "6901700100000"
+  },
+  {
+    "title": "Торопец",
+    "region_code": "69",
+    "kladr_code": "6903400100000"
+  },
+  {
+    "title": "Томск",
+    "region_code": "70",
+    "kladr_code": "7000000100000"
+  },
+  {
+    "title": "Кедровый",
+    "region_code": "70",
+    "kladr_code": "7000000200000"
+  },
+  {
+    "title": "Северск",
+    "region_code": "70",
+    "kladr_code": "7000000300000"
+  },
+  {
+    "title": "Стрежевой",
+    "region_code": "70",
+    "kladr_code": "7000000400000"
+  },
+  {
+    "title": "Асино",
+    "region_code": "70",
+    "kladr_code": "7000300100000"
+  },
+  {
+    "title": "Колпашево",
+    "region_code": "70",
+    "kladr_code": "7000900100000"
+  },
+  {
+    "title": "Тула",
+    "region_code": "71",
+    "kladr_code": "7100000100000"
+  },
+  {
+    "title": "Донской",
+    "region_code": "71",
+    "kladr_code": "7100000200000"
+  },
+  {
+    "title": "Алексин",
+    "region_code": "71",
+    "kladr_code": "7100200100000"
+  },
+  {
+    "title": "Белев",
+    "region_code": "71",
+    "kladr_code": "7100400100000"
+  },
+  {
+    "title": "Богородицк",
+    "region_code": "71",
+    "kladr_code": "7100500100000"
+  },
+  {
+    "title": "Венев",
+    "region_code": "71",
+    "kladr_code": "7100600100000"
+  },
+  {
+    "title": "Ефремов",
+    "region_code": "71",
+    "kladr_code": "7101000100000"
+  },
+  {
+    "title": "Кимовск",
+    "region_code": "71",
+    "kladr_code": "7101300100000"
+  },
+  {
+    "title": "Киреевск",
+    "region_code": "71",
+    "kladr_code": "7101400100000"
+  },
+  {
+    "title": "Болохово",
+    "region_code": "71",
+    "kladr_code": "7101400200000"
+  },
+  {
+    "title": "Липки",
+    "region_code": "71",
+    "kladr_code": "7101400300000"
+  },
+  {
+    "title": "Новомосковск",
+    "region_code": "71",
+    "kladr_code": "7101700100000"
+  },
+  {
+    "title": "Плавск",
+    "region_code": "71",
+    "kladr_code": "7101900100000"
+  },
+  {
+    "title": "Суворов",
+    "region_code": "71",
+    "kladr_code": "7102000100000"
+  },
+  {
+    "title": "Чекалин",
+    "region_code": "71",
+    "kladr_code": "7102000200000"
+  },
+  {
+    "title": "Узловая",
+    "region_code": "71",
+    "kladr_code": "7102200100000"
+  },
+  {
+    "title": "Щекино",
+    "region_code": "71",
+    "kladr_code": "7102400100000"
+  },
+  {
+    "title": "Советск",
+    "region_code": "71",
+    "kladr_code": "7102400200000"
+  },
+  {
+    "title": "Ясногорск",
+    "region_code": "71",
+    "kladr_code": "7102500100000"
+  },
+  {
+    "title": "Тюмень",
+    "region_code": "72",
+    "kladr_code": "7200000100000"
+  },
+  {
+    "title": "Тобольск",
+    "region_code": "72",
+    "kladr_code": "7200000200000"
+  },
+  {
+    "title": "Ишим",
+    "region_code": "72",
+    "kladr_code": "7200000300000"
+  },
+  {
+    "title": "Заводоуковск",
+    "region_code": "72",
+    "kladr_code": "7200000400000"
+  },
+  {
+    "title": "Ялуторовск",
+    "region_code": "72",
+    "kladr_code": "7200000500000"
+  },
+  {
+    "title": "Ульяновск",
+    "region_code": "73",
+    "kladr_code": "7300000100000"
+  },
+  {
+    "title": "Димитровград",
+    "region_code": "73",
+    "kladr_code": "7300000200000"
+  },
+  {
+    "title": "Новоульяновск",
+    "region_code": "73",
+    "kladr_code": "7300000400000"
+  },
+  {
+    "title": "Барыш",
+    "region_code": "73",
+    "kladr_code": "7300300100000"
+  },
+  {
+    "title": "Инза",
+    "region_code": "73",
+    "kladr_code": "7300500100000"
+  },
+  {
+    "title": "Сенгилей",
+    "region_code": "73",
+    "kladr_code": "7301500100000"
+  },
+  {
+    "title": "Челябинск",
+    "region_code": "74",
+    "kladr_code": "7400000100000"
+  },
+  {
+    "title": "Верхний Уфалей",
+    "region_code": "74",
+    "kladr_code": "7400000200000"
+  },
+  {
+    "title": "Коркино",
+    "region_code": "74",
+    "kladr_code": "7400000300000"
+  },
+  {
+    "title": "Златоуст",
+    "region_code": "74",
+    "kladr_code": "7400000400000"
+  },
+  {
+    "title": "Карабаш",
+    "region_code": "74",
+    "kladr_code": "7400000500000"
+  },
+  {
+    "title": "Копейск",
+    "region_code": "74",
+    "kladr_code": "7400000600000"
+  },
+  {
+    "title": "Кыштым",
+    "region_code": "74",
+    "kladr_code": "7400000800000"
+  },
+  {
+    "title": "Магнитогорск",
+    "region_code": "74",
+    "kladr_code": "7400000900000"
+  },
+  {
+    "title": "Миасс",
+    "region_code": "74",
+    "kladr_code": "7400001000000"
+  },
+  {
+    "title": "Озерск",
+    "region_code": "74",
+    "kladr_code": "7400001100000"
+  },
+  {
+    "title": "Снежинск",
+    "region_code": "74",
+    "kladr_code": "7400001300000"
+  },
+  {
+    "title": "Трехгорный",
+    "region_code": "74",
+    "kladr_code": "7400001400000"
+  },
+  {
+    "title": "Усть-Катав",
+    "region_code": "74",
+    "kladr_code": "7400001500000"
+  },
+  {
+    "title": "Южноуральск",
+    "region_code": "74",
+    "kladr_code": "7400001600000"
+  },
+  {
+    "title": "Чебаркуль",
+    "region_code": "74",
+    "kladr_code": "7400003500000"
+  },
+  {
+    "title": "Троицк",
+    "region_code": "74",
+    "kladr_code": "7400003600000"
+  },
+  {
+    "title": "Миньяр",
+    "region_code": "74",
+    "kladr_code": "7400200100000"
+  },
+  {
+    "title": "Сим",
+    "region_code": "74",
+    "kladr_code": "7400200200000"
+  },
+  {
+    "title": "Аша",
+    "region_code": "74",
+    "kladr_code": "7400200300000"
+  },
+  {
+    "title": "Карталы",
+    "region_code": "74",
+    "kladr_code": "7400700100000"
+  },
+  {
+    "title": "Касли",
+    "region_code": "74",
+    "kladr_code": "7400900100000"
+  },
+  {
+    "title": "Юрюзань",
+    "region_code": "74",
+    "kladr_code": "7401000100000"
+  },
+  {
+    "title": "Катав-Ивановск",
+    "region_code": "74",
+    "kladr_code": "7401000200000"
+  },
+  {
+    "title": "Бакал",
+    "region_code": "74",
+    "kladr_code": "7401700100000"
+  },
+  {
+    "title": "Сатка",
+    "region_code": "74",
+    "kladr_code": "7401700200000"
+  },
+  {
+    "title": "Верхнеуральск",
+    "region_code": "74",
+    "kladr_code": "7402900100000"
+  },
+  {
+    "title": "Куса",
+    "region_code": "74",
+    "kladr_code": "7403400100000"
+  },
+  {
+    "title": "Нязепетровск",
+    "region_code": "74",
+    "kladr_code": "7403600100000"
+  },
+  {
+    "title": "Еманжелинск",
+    "region_code": "74",
+    "kladr_code": "7404400100000"
+  },
+  {
+    "title": "Пласт",
+    "region_code": "74",
+    "kladr_code": "7404600100000"
+  },
+  {
+    "title": "Чита",
+    "region_code": "75",
+    "kladr_code": "7500000100000"
+  },
+  {
+    "title": "Балей",
+    "region_code": "75",
+    "kladr_code": "7500400100000"
+  },
+  {
+    "title": "Борзя",
+    "region_code": "75",
+    "kladr_code": "7500500100000"
+  },
+  {
+    "title": "Краснокаменск",
+    "region_code": "75",
+    "kladr_code": "7501100100000"
+  },
+  {
+    "title": "Могоча",
+    "region_code": "75",
+    "kladr_code": "7501400100000"
+  },
+  {
+    "title": "Нерчинск",
+    "region_code": "75",
+    "kladr_code": "7501500100000"
+  },
+  {
+    "title": "Петровск-Забайкальский",
+    "region_code": "75",
+    "kladr_code": "7501900100000"
+  },
+  {
+    "title": "Сретенск",
+    "region_code": "75",
+    "kladr_code": "7502100100000"
+  },
+  {
+    "title": "Хилок",
+    "region_code": "75",
+    "kladr_code": "7502500100000"
+  },
+  {
+    "title": "Шилка",
+    "region_code": "75",
+    "kladr_code": "7502800100000"
+  },
+  {
+    "title": "Ярославль",
+    "region_code": "76",
+    "kladr_code": "7600000100000"
+  },
+  {
+    "title": "Переславль-Залесский",
+    "region_code": "76",
+    "kladr_code": "7600000200000"
+  },
+  {
+    "title": "Гаврилов-Ям",
+    "region_code": "76",
+    "kladr_code": "7600500100000"
+  },
+  {
+    "title": "Данилов",
+    "region_code": "76",
+    "kladr_code": "7600600100000"
+  },
+  {
+    "title": "Любим",
+    "region_code": "76",
+    "kladr_code": "7600700100000"
+  },
+  {
+    "title": "Мышкин",
+    "region_code": "76",
+    "kladr_code": "7600800100000"
+  },
+  {
+    "title": "Пошехонье",
+    "region_code": "76",
+    "kladr_code": "7601300100000"
+  },
+  {
+    "title": "Ростов Великий",
+    "region_code": "76",
+    "kladr_code": "7601400100000"
+  },
+  {
+    "title": "Рыбинск",
+    "region_code": "76",
+    "kladr_code": "7601500100000"
+  },
+  {
+    "title": "Тутаев",
+    "region_code": "76",
+    "kladr_code": "7601600100000"
+  },
+  {
+    "title": "Углич",
+    "region_code": "76",
+    "kladr_code": "7601700100000"
+  },
+  {
+    "title": "Москва",
+    "region_code": "77",
+    "kladr_code": "7700000000000"
+  },
+  {
+    "title": "Зеленоград",
+    "region_code": "77",
+    "kladr_code": "7700000200000"
+  },
+  {
+    "title": "Щербинка",
+    "region_code": "77",
+    "kladr_code": "7700000300000"
+  },
+  {
+    "title": "Троицк",
+    "region_code": "77",
+    "kladr_code": "7700000500000"
+  },
+  {
+    "title": "Московский",
+    "region_code": "77",
+    "kladr_code": "7702600100000"
+  },
+  {
+    "title": "Санкт-Петербург",
+    "region_code": "78",
+    "kladr_code": "7800000000000"
+  },
+  {
+    "title": "Зеленогорск",
+    "region_code": "78",
+    "kladr_code": "7800000200000"
+  },
+  {
+    "title": "Колпино",
+    "region_code": "78",
+    "kladr_code": "7800000300000"
+  },
+  {
+    "title": "Красное Село",
+    "region_code": "78",
+    "kladr_code": "7800000400000"
+  },
+  {
+    "title": "Кронштадт",
+    "region_code": "78",
+    "kladr_code": "7800000500000"
+  },
+  {
+    "title": "Ломоносов",
+    "region_code": "78",
+    "kladr_code": "7800000600000"
+  },
+  {
+    "title": "Павловск",
+    "region_code": "78",
+    "kladr_code": "7800000700000"
+  },
+  {
+    "title": "Петергоф",
+    "region_code": "78",
+    "kladr_code": "7800000800000"
+  },
+  {
+    "title": "Пушкин",
+    "region_code": "78",
+    "kladr_code": "7800000900000"
+  },
+  {
+    "title": "Сестрорецк",
+    "region_code": "78",
+    "kladr_code": "7800001000000"
+  },
+  {
+    "title": "Биробиджан",
+    "region_code": "79",
+    "kladr_code": "7900000100000"
+  },
+  {
+    "title": "Облучье",
+    "region_code": "79",
+    "kladr_code": "7900300100000"
+  },
+  {
+    "title": "Нарьян-Мар",
+    "region_code": "83",
+    "kladr_code": "8300000100000"
+  },
+  {
+    "title": "Ханты-Мансийск",
+    "region_code": "86",
+    "kladr_code": "8600000100000"
+  },
+  {
+    "title": "Когалым",
+    "region_code": "86",
+    "kladr_code": "8600000200000"
+  },
+  {
+    "title": "Лангепас",
+    "region_code": "86",
+    "kladr_code": "8600000300000"
+  },
+  {
+    "title": "Мегион",
+    "region_code": "86",
+    "kladr_code": "8600000400000"
+  },
+  {
+    "title": "Нягань",
+    "region_code": "86",
+    "kladr_code": "8600000500000"
+  },
+  {
+    "title": "Покачи",
+    "region_code": "86",
+    "kladr_code": "8600000600000"
+  },
+  {
+    "title": "Пыть-Ях",
+    "region_code": "86",
+    "kladr_code": "8600000700000"
+  },
+  {
+    "title": "Урай",
+    "region_code": "86",
+    "kladr_code": "8600000900000"
+  },
+  {
+    "title": "Сургут",
+    "region_code": "86",
+    "kladr_code": "8600001000000"
+  },
+  {
+    "title": "Нижневартовск",
+    "region_code": "86",
+    "kladr_code": "8600001100000"
+  },
+  {
+    "title": "Белоярский",
+    "region_code": "86",
+    "kladr_code": "8600001300000"
+  },
+  {
+    "title": "Нефтеюганск",
+    "region_code": "86",
+    "kladr_code": "8600001400000"
+  },
+  {
+    "title": "Радужный",
+    "region_code": "86",
+    "kladr_code": "8600001500000"
+  },
+  {
+    "title": "Югорск",
+    "region_code": "86",
+    "kladr_code": "8600001600000"
+  },
+  {
+    "title": "Советский",
+    "region_code": "86",
+    "kladr_code": "8600800100000"
+  },
+  {
+    "title": "Лянтор",
+    "region_code": "86",
+    "kladr_code": "8600900200000"
+  },
+  {
+    "title": "Анадырь",
+    "region_code": "87",
+    "kladr_code": "8700000100000"
+  },
+  {
+    "title": "Билибино",
+    "region_code": "87",
+    "kladr_code": "8700300100000"
+  },
+  {
+    "title": "Певек",
+    "region_code": "87",
+    "kladr_code": "8700600100000"
+  },
+  {
+    "title": "Салехард",
+    "region_code": "89",
+    "kladr_code": "8900000100000"
+  },
+  {
+    "title": "Губкинский",
+    "region_code": "89",
+    "kladr_code": "8900000200000"
+  },
+  {
+    "title": "Муравленко",
+    "region_code": "89",
+    "kladr_code": "8900000400000"
+  },
+  {
+    "title": "Надым",
+    "region_code": "89",
+    "kladr_code": "8900000500000"
+  },
+  {
+    "title": "Новый Уренгой",
+    "region_code": "89",
+    "kladr_code": "8900000600000"
+  },
+  {
+    "title": "Ноябрьск",
+    "region_code": "89",
+    "kladr_code": "8900000700000"
+  },
+  {
+    "title": "Лабытнанги",
+    "region_code": "89",
+    "kladr_code": "8900300100000"
+  },
+  {
+    "title": "Тарко-Сале",
+    "region_code": "89",
+    "kladr_code": "8900400100000"
+  },
+  {
+    "title": "Бердянск",
+    "region_code": "90",
+    "kladr_code": "9000000100000"
+  },
+  {
+    "title": "Мелитополь",
+    "region_code": "90",
+    "kladr_code": "9000000200000"
+  },
+  {
+    "title": "Энергодар",
+    "region_code": "90",
+    "kladr_code": "9000000300000"
+  },
+  {
+    "title": "Запорожье",
+    "region_code": "90",
+    "kladr_code": "9000100100000"
+  },
+  {
+    "title": "Вольнянск",
+    "region_code": "90",
+    "kladr_code": "9000100200000"
+  },
+  {
+    "title": "Гуляйполе",
+    "region_code": "90",
+    "kladr_code": "9000300100000"
+  },
+  {
+    "title": "Пологи",
+    "region_code": "90",
+    "kladr_code": "9000300200000"
+  },
+  {
+    "title": "Орехов",
+    "region_code": "90",
+    "kladr_code": "9000300500000"
+  },
+  {
+    "title": "Васильевка",
+    "region_code": "90",
+    "kladr_code": "9000400100000"
+  },
+  {
+    "title": "Днепрорудное",
+    "region_code": "90",
+    "kladr_code": "9000400400000"
+  },
+  {
+    "title": "Каменка-Днепровская",
+    "region_code": "90",
+    "kladr_code": "9000800100000"
+  },
+  {
+    "title": "Приморск",
+    "region_code": "90",
+    "kladr_code": "9001200100000"
+  },
+  {
+    "title": "Молочанск",
+    "region_code": "90",
+    "kladr_code": "9001300100000"
+  },
+  {
+    "title": "Токмак",
+    "region_code": "90",
+    "kladr_code": "9001300200000"
+  },
+  {
+    "title": "Керчь",
+    "region_code": "91",
+    "kladr_code": "9100000100000"
+  },
+  {
+    "title": "Армянск",
+    "region_code": "91",
+    "kladr_code": "9100000200000"
+  },
+  {
+    "title": "Саки",
+    "region_code": "91",
+    "kladr_code": "9100000300000"
+  },
+  {
+    "title": "Красноперекопск",
+    "region_code": "91",
+    "kladr_code": "9100000400000"
+  },
+  {
+    "title": "Судак",
+    "region_code": "91",
+    "kladr_code": "9100000500000"
+  },
+  {
+    "title": "Джанкой",
+    "region_code": "91",
+    "kladr_code": "9100000600000"
+  },
+  {
+    "title": "Симферополь",
+    "region_code": "91",
+    "kladr_code": "9100000700000"
+  },
+  {
+    "title": "Ялта",
+    "region_code": "91",
+    "kladr_code": "9100000800000"
+  },
+  {
+    "title": "Евпатория",
+    "region_code": "91",
+    "kladr_code": "9100000900000"
+  },
+  {
+    "title": "Феодосия",
+    "region_code": "91",
+    "kladr_code": "9100001000000"
+  },
+  {
+    "title": "Алушта",
+    "region_code": "91",
+    "kladr_code": "9100001100000"
+  },
+  {
+    "title": "Бахчисарай",
+    "region_code": "91",
+    "kladr_code": "9100100100000"
+  },
+  {
+    "title": "Белогорск",
+    "region_code": "91",
+    "kladr_code": "9100200100000"
+  },
+  {
+    "title": "Старый Крым",
+    "region_code": "91",
+    "kladr_code": "9100400100000"
+  },
+  {
+    "title": "Щелкино",
+    "region_code": "91",
+    "kladr_code": "9100700100000"
+  },
+  {
+    "title": "Севастополь",
+    "region_code": "92",
+    "kladr_code": "9200000000000"
+  },
+  {
+    "title": "Инкерман",
+    "region_code": "92",
+    "kladr_code": "9200000100000"
+  },
+  {
+    "title": "Балаклава",
+    "region_code": "92",
+    "kladr_code": "9200000200000"
+  },
+  {
+    "title": "Мариуполь",
+    "region_code": "93",
+    "kladr_code": "9300000100000"
+  },
+  {
+    "title": "Макеевка",
+    "region_code": "93",
+    "kladr_code": "9300000200000"
+  },
+  {
+    "title": "Горловка",
+    "region_code": "93",
+    "kladr_code": "9300000700000"
+  },
+  {
+    "title": "Торез",
+    "region_code": "93",
+    "kladr_code": "9300001000000"
+  },
+  {
+    "title": "Докучаевск",
+    "region_code": "93",
+    "kladr_code": "9300001100000"
+  },
+  {
+    "title": "Снежное",
+    "region_code": "93",
+    "kladr_code": "9300001300000"
+  },
+  {
+    "title": "Иловайск",
+    "region_code": "93",
+    "kladr_code": "9300001900000"
+  },
+  {
+    "title": "Краматорск",
+    "region_code": "93",
+    "kladr_code": "9300002000000"
+  },
+  {
+    "title": "Донецк",
+    "region_code": "93",
+    "kladr_code": "9300100000000"
+  },
+  {
+    "title": "Моспино",
+    "region_code": "93",
+    "kladr_code": "9300100100000"
+  },
+  {
+    "title": "Марьинка",
+    "region_code": "93",
+    "kladr_code": "9300100200000"
+  },
+  {
+    "title": "Красногоровка",
+    "region_code": "93",
+    "kladr_code": "9300100300000"
+  },
+  {
+    "title": "Артемовск",
+    "region_code": "93",
+    "kladr_code": "9300300100000"
+  },
+  {
+    "title": "Дзержинск",
+    "region_code": "93",
+    "kladr_code": "9300300200000"
+  },
+  {
+    "title": "Артемово",
+    "region_code": "93",
+    "kladr_code": "9300300300000"
+  },
+  {
+    "title": "Соледар",
+    "region_code": "93",
+    "kladr_code": "9300300400000"
+  },
+  {
+    "title": "Северск",
+    "region_code": "93",
+    "kladr_code": "9300300500000"
+  },
+  {
+    "title": "Часов Яр",
+    "region_code": "93",
+    "kladr_code": "9300300700000"
+  },
+  {
+    "title": "Димитров",
+    "region_code": "93",
+    "kladr_code": "9300600100000"
+  },
+  {
+    "title": "Красноармейск",
+    "region_code": "93",
+    "kladr_code": "9300600200000"
+  },
+  {
+    "title": "Новогродовка",
+    "region_code": "93",
+    "kladr_code": "9300601000000"
+  },
+  {
+    "title": "Родинское",
+    "region_code": "93",
+    "kladr_code": "9300601100000"
+  },
+  {
+    "title": "Селидово",
+    "region_code": "93",
+    "kladr_code": "9300601200000"
+  },
+  {
+    "title": "Украинск",
+    "region_code": "93",
+    "kladr_code": "9300601300000"
+  },
+  {
+    "title": "Славянск",
+    "region_code": "93",
+    "kladr_code": "9300800100000"
+  },
+  {
+    "title": "Николаевка",
+    "region_code": "93",
+    "kladr_code": "9300800400000"
+  },
+  {
+    "title": "Святогорск",
+    "region_code": "93",
+    "kladr_code": "9300800500000"
+  },
+  {
+    "title": "Харцызск",
+    "region_code": "93",
+    "kladr_code": "9300900000000"
+  },
+  {
+    "title": "Зугрэс",
+    "region_code": "93",
+    "kladr_code": "9300900100000"
+  },
+  {
+    "title": "Енакиево",
+    "region_code": "93",
+    "kladr_code": "9301000000000"
+  },
+  {
+    "title": "Юнокоммунаровск",
+    "region_code": "93",
+    "kladr_code": "9301000100000"
+  },
+  {
+    "title": "Углегорск",
+    "region_code": "93",
+    "kladr_code": "9301000200000"
+  },
+  {
+    "title": "Кировское",
+    "region_code": "93",
+    "kladr_code": "9301200100000"
+  },
+  {
+    "title": "Ждановка",
+    "region_code": "93",
+    "kladr_code": "9301200200000"
+  },
+  {
+    "title": "Шахтерск",
+    "region_code": "93",
+    "kladr_code": "9301200300000"
+  },
+  {
+    "title": "Угледар",
+    "region_code": "93",
+    "kladr_code": "9301300100000"
+  },
+  {
+    "title": "Волноваха",
+    "region_code": "93",
+    "kladr_code": "9301300200000"
+  },
+  {
+    "title": "Комсомольское",
+    "region_code": "93",
+    "kladr_code": "9301400100000"
+  },
+  {
+    "title": "Красный Лиман",
+    "region_code": "93",
+    "kladr_code": "9301500100000"
+  },
+  {
+    "title": "Дебальцево",
+    "region_code": "93",
+    "kladr_code": "9301700000000"
+  },
+  {
+    "title": "Светлодарск",
+    "region_code": "93",
+    "kladr_code": "9301700100000"
+  },
+  {
+    "title": "Амвросиевка",
+    "region_code": "93",
+    "kladr_code": "9301900100000"
+  },
+  {
+    "title": "Белозерское",
+    "region_code": "93",
+    "kladr_code": "9302100600000"
+  },
+  {
+    "title": "Белицкое",
+    "region_code": "93",
+    "kladr_code": "9302100700000"
+  },
+  {
+    "title": "Доброполье",
+    "region_code": "93",
+    "kladr_code": "9302100800000"
+  },
+  {
+    "title": "Дружковка",
+    "region_code": "93",
+    "kladr_code": "9302200300000"
+  },
+  {
+    "title": "Константиновка",
+    "region_code": "93",
+    "kladr_code": "9302200400000"
+  },
+  {
+    "title": "Горняк",
+    "region_code": "93",
+    "kladr_code": "9302400100000"
+  },
+  {
+    "title": "Курахово",
+    "region_code": "93",
+    "kladr_code": "9302400200000"
+  },
+  {
+    "title": "Новоазовск",
+    "region_code": "93",
+    "kladr_code": "9302500100000"
+  },
+  {
+    "title": "Авдеевка",
+    "region_code": "93",
+    "kladr_code": "9302600100000"
+  },
+  {
+    "title": "Ясиноватая",
+    "region_code": "93",
+    "kladr_code": "9302600200000"
+  },
+  {
+    "title": "Ровеньки",
+    "region_code": "94",
+    "kladr_code": "9400000200000"
+  },
+  {
+    "title": "Северодонецк",
+    "region_code": "94",
+    "kladr_code": "9400000400000"
+  },
+  {
+    "title": "Рубежное",
+    "region_code": "94",
+    "kladr_code": "9400000500000"
+  },
+  {
+    "title": "Алчевск",
+    "region_code": "94",
+    "kladr_code": "9400000600000"
+  },
+  {
+    "title": "Антрацит",
+    "region_code": "94",
+    "kladr_code": "9400000700000"
+  },
+  {
+    "title": "Брянка",
+    "region_code": "94",
+    "kladr_code": "9400000800000"
+  },
+  {
+    "title": "Кировск",
+    "region_code": "94",
+    "kladr_code": "9400000900000"
+  },
+  {
+    "title": "Свердловск",
+    "region_code": "94",
+    "kladr_code": "9400100000000"
+  },
+  {
+    "title": "Червонопартизанск",
+    "region_code": "94",
+    "kladr_code": "9400100300000"
+  },
+  {
+    "title": "Первомайск",
+    "region_code": "94",
+    "kladr_code": "9400400000000"
+  },
+  {
+    "title": "Горское",
+    "region_code": "94",
+    "kladr_code": "9400400200000"
+  },
+  {
+    "title": "Золотое",
+    "region_code": "94",
+    "kladr_code": "9400400300000"
+  },
+  {
+    "title": "Попасная",
+    "region_code": "94",
+    "kladr_code": "9400400400000"
+  },
+  {
+    "title": "Луганск",
+    "region_code": "94",
+    "kladr_code": "9400600000000"
+  },
+  {
+    "title": "Александровск",
+    "region_code": "94",
+    "kladr_code": "9400600100000"
+  },
+  {
+    "title": "Счастье",
+    "region_code": "94",
+    "kladr_code": "9400600200000"
+  },
+  {
+    "title": "Краснодон",
+    "region_code": "94",
+    "kladr_code": "9400700000000"
+  },
+  {
+    "title": "Молодогвардейск",
+    "region_code": "94",
+    "kladr_code": "9400700100000"
+  },
+  {
+    "title": "Суходольск",
+    "region_code": "94",
+    "kladr_code": "9400700200000"
+  },
+  {
+    "title": "Красный Луч",
+    "region_code": "94",
+    "kladr_code": "9400800000000"
+  },
+  {
+    "title": "Петровское",
+    "region_code": "94",
+    "kladr_code": "9400800100000"
+  },
+  {
+    "title": "Миусинск",
+    "region_code": "94",
+    "kladr_code": "9400800200000"
+  },
+  {
+    "title": "Вахрушево",
+    "region_code": "94",
+    "kladr_code": "9400800300000"
+  },
+  {
+    "title": "Лисичанск",
+    "region_code": "94",
+    "kladr_code": "9400900000000"
+  },
+  {
+    "title": "Новодружеск",
+    "region_code": "94",
+    "kladr_code": "9400900100000"
+  },
+  {
+    "title": "Приволье",
+    "region_code": "94",
+    "kladr_code": "9400900200000"
+  },
+  {
+    "title": "Сватово",
+    "region_code": "94",
+    "kladr_code": "9401200100000"
+  },
+  {
+    "title": "Старобельск",
+    "region_code": "94",
+    "kladr_code": "9401400100000"
+  },
+  {
+    "title": "Стаханов",
+    "region_code": "94",
+    "kladr_code": "9401700000000"
+  },
+  {
+    "title": "Алмазная",
+    "region_code": "94",
+    "kladr_code": "9401700100000"
+  },
+  {
+    "title": "Ирмино",
+    "region_code": "94",
+    "kladr_code": "9401700300000"
+  },
+  {
+    "title": "Кременная",
+    "region_code": "94",
+    "kladr_code": "9402400100000"
+  },
+  {
+    "title": "Зимогорье",
+    "region_code": "94",
+    "kladr_code": "9402500100000"
+  },
+  {
+    "title": "Лутугино",
+    "region_code": "94",
+    "kladr_code": "9402600100000"
+  },
+  {
+    "title": "Артемовск",
+    "region_code": "94",
+    "kladr_code": "9402900100000"
+  },
+  {
+    "title": "Зоринск",
+    "region_code": "94",
+    "kladr_code": "9402900300000"
+  },
+  {
+    "title": "Перевальск",
+    "region_code": "94",
+    "kladr_code": "9402900500000"
+  },
+  {
+    "title": "Херсон",
+    "region_code": "95",
+    "kladr_code": "9500000200000"
+  },
+  {
+    "title": "Каховка",
+    "region_code": "95",
+    "kladr_code": "9500200100000"
+  },
+  {
+    "title": "Скадовск",
+    "region_code": "95",
+    "kladr_code": "9500300100000"
+  },
+  {
+    "title": "Геническ",
+    "region_code": "95",
+    "kladr_code": "9500400100000"
+  },
+  {
+    "title": "Берислав",
+    "region_code": "95",
+    "kladr_code": "9500500100000"
+  },
+  {
+    "title": "Голая Пристань",
+    "region_code": "95",
+    "kladr_code": "9501000100000"
+  },
+  {
+    "title": "Снигиревка",
+    "region_code": "95",
+    "kladr_code": "9501700100000"
+  },
+  {
+    "title": "Алешки",
+    "region_code": "95",
+    "kladr_code": "9502000100000"
+  },
+  {
+    "title": "Новая Каховка",
+    "region_code": "95",
+    "kladr_code": "9502200000000"
+  },
+  {
+    "title": "Таврийск",
+    "region_code": "95",
+    "kladr_code": "9502200200000"
+  },
+  {
+    "title": "Байконур",
+    "region_code": "99",
+    "kladr_code": "9900000000000"
+  }
+]
